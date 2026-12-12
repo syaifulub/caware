@@ -1,0 +1,6 @@
+Amendment v14 run notes
+1. Plan fingerprinted (amendment_v14_fingerprint.txt) before run_v14.py was written.
+2. A2 ran first (about 5 s on two cores). For the entropy at C*, the closed-form column of the A2 ratio uses the
+   assemblage-bootstrap variance of the full sample (16 resamples), as the v13 pipeline does; the entropy has no
+   closed form.
+3. A1 ran afterwards, alone, with two worker processes.

@@ -1,0 +1,3 @@
+c9c0fe82a7d5fa40a2fcb094bf587fddbd02b8211b1d3cc2c24467fb55b0d26b  results_real/amend_v14/AMENDMENT_v14.md
+8f4c66556bfc98acea899e9b905421659537295698da05ed341628e6e296a87d  caware_ext/analytic.py
+Sat Dec 12 06:51:42 UTC 2026
