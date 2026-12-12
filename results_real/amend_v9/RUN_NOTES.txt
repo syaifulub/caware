@@ -1,0 +1,13 @@
+Run history for amendment v9 (GSE267097)
+- AMENDMENT_v9.md written and fingerprinted before any GSE267097 file was obtained.
+- run_external_v9.py written afterwards and smoke-tested by using the development cohort as a stand-in for the external
+  cohort (output in /tmp, not a result). That run also produced the pre-specified development LOPO reference of the
+  sub-models (v9_dev_lopo_submodels.csv, copied here; it does not depend on external data): AUROC 0.649 (naive),
+  0.606 (K1), 0.591 (K1+K2), i.e. without the TCR block the RNA + composition sub-model discriminates weakly.
+- External data: not yet available (awaiting GSE267097 files and the outcome table).
+- Inputs built once from all 12 pre-treatment libraries (make_external_v9_inputs.py -> data/ext9). Library_0's hashtag
+  file names its patients by internal IDs (CART033, CART044, WTZ006) with no public mapping to Tis-01/06/07, so by the
+  addendum rule (cells assigned to a labelled patient) no Library_0 cell is used: Tis-01 and Tis-07 are lost and Tis-06
+  is taken from Anna_CART_3. 40 labelled patients remain.
+- run_external_v9.py run once on the 40 external patients -> v9_external_metrics.csv, v9_external_predictions.csv,
+  v9_P4_labelfree.csv, v9_summary.json (development LOPO reference recomputed identically).

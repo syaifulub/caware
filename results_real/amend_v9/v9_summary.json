@@ -1,0 +1,42 @@
+{
+  "genes_used": [
+    "CD3D",
+    "CD3E",
+    "CD4",
+    "CD8A",
+    "NKG7",
+    "GNLY",
+    "MS4A1",
+    "GZMB",
+    "PRF1",
+    "IFNG",
+    "PDCD1",
+    "LAG3",
+    "TIGIT",
+    "HAVCR2",
+    "TOX",
+    "TCF7",
+    "IL7R",
+    "CCR7",
+    "CXCR3",
+    "CXCR4"
+  ],
+  "n_ext": 40,
+  "n_pos": 20,
+  "missing_labelled": [],
+  "paired_diff": {
+    "dAUROC": -0.06000000000000005,
+    "lo": -0.1925625000000001,
+    "hi": 0.05999999999999994
+  },
+  "subgroup_axicel": {
+    "naive plain": 0.48749999999999993,
+    "k1 plain": 0.5125,
+    "k1 k2": 0.5,
+    "n": 18
+  },
+  "cells_median": {
+    "dev": 3991.0,
+    "ext": 1978.5
+  }
+}
