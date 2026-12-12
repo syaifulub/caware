@@ -1,0 +1,11 @@
+Run history for amendment v11
+- AMENDMENT_v11.md written and fingerprinted (amendment_v11_fingerprint.txt) before run_v11.py was written or run.
+- First run stopped with two errors before any result was printed:
+  (1) division by zero in the patient-bootstrap of rho when a resample had per-unit variance 0 (resamples made only
+      of patients with no cells of a rare type); fixed by returning NaN for such resamples and using nanquantile.
+  (2) V11-2: the plan sets m = max(50, 5th percentile of eligible patients' CD8 TCR counts) and subsamples without
+      replacement; patients with fewer than m cells cannot be subsampled. They are excluded from V11-2 (P10, P25;
+      m = 123). This is a deviation from the written plan, which did not say what to do for them; recorded here.
+- Second run: single complete run (run_v11.log). No rule, threshold, gene list or seed was changed after results.
+- Note on M3 (B-cell share, development): median share 0.02%; the between-patient variance is driven by a few
+  patients with many B cells, so its rho interval is very wide (0.002-16). Reported as is.

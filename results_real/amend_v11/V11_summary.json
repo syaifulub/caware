@@ -1,0 +1,23 @@
+{
+  "m_subsample": 123,
+  "eligible_patients": 26,
+  "excluded_below_m": [
+    "P10",
+    "P25"
+  ],
+  "under_50": [
+    "P1",
+    "P12",
+    "P13",
+    "P3"
+  ],
+  "labelled_eligible": 23,
+  "technical_nCount": {
+    "median_ratio": 0.9126843358406509,
+    "p": 2.9390827922509526e-05,
+    "patients": 26
+  },
+  "sign_agreement": "3/6",
+  "spearman_rho": -0.028571428571428574,
+  "spearman_p": 0.9571545189504373
+}
