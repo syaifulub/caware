@@ -1,0 +1,13 @@
+Run history for amendment v8
+- AMENDMENT_v8.md written and fingerprinted before any run.
+- run_v8_asymmetric.py: single run.
+- run_v8_real.py --only 34: first run; V8-3 K2 predictions did not reproduce E3 exactly (K1+K2 shifted slope 0.696
+  versus 0.686) because the feature-cache key, which seeds the bootstrap, differed from run_external_v7.py. The keys
+  were changed to those of E3 and P5 (as the amendment requires exact reproduction) and V8-3/V8-4 were rerun together
+  with V8-2/V8-5 (--only 3452); the reported files are from that run and reproduce E3 and P5 exactly.
+- V8-4 threshold and all rules were applied as written; no threshold was changed after seeing results.
+- Correction (after the run): the V8-5 annotation-agreement statistics in V8_summary.json were first computed over all
+  32 patients' cells and compared the truncated label 'Othe' (annotate_markers.py stores 'Other' as 'Othe') with
+  'Other', which understated agreement (reported 67% overall, 82% T vs non-T, 94% matched). Recomputed on the 29
+  labelled patients with 'Othe' = 'Other': 100% matched, 70% overall, 84% T vs non-T; run_v8_real.py fixed accordingly.
+  The V8-5 model results were not affected (unlabelled patients are not loaded; load_inputs maps 'Othe' to Other).
