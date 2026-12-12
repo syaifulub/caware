@@ -1,0 +1,26 @@
+\begin{table}[H]
+\caption{Real data, 29 labelled patients (13 LtR): pre-specified biological hypotheses (P6, H5) and technical negative-control exposures (A2). Adjusted log-odds ratio per SD from a logistic model with log RNA cells and TCR per T cell, stratified bootstrap 95\% interval; $q$: Benjamini--Hochberg within P6.}\label{tab:real_p2}
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Hypothesis & Median LtR & Median NR+R & $p$ (MW) & Adjusted log-OR [95\% CI] & $q$\\
+\midrule
+H1 CD8 share (CLR) & 0.59 & 0.146 & 0.100 & $+0.84$ [-0.15, 2.20] & 0.45\\
+H2 lymphocyte/monocyte log-ratio & 1.96 & 1.37 & 0.469 & $+0.21$ [-0.74, 1.47] & 0.70\\
+H3 B-cell share (logit) & -7.66 & -6.99 & 0.100 & $-0.26$ [-2.08, 0.53] & 0.45\\
+H4 evenness (plug-in) & 0.915 & 0.975 & 0.196 & $-0.03$ [-1.14, 1.05] & 0.59\\
+H4 Gini-Simpson (plug-in) & 0.995 & 0.993 & 0.392 & $+0.64$ [-0.45, 3.38] & 0.70\\
+H4 top-clone fraction (plug-in) & 0.0399 & 0.0425 & 0.776 & $-0.50$ [-2.01, 0.48] & 0.78\\
+H4 Shannon at C* (K1) & 2.45 & 3.61 & 0.709 & $-0.24$ [-1.32, 0.78] & 0.78\\
+H4 Gini-Simpson unbiased (K1) & 0.995 & 0.998 & 0.554 & $+0.34$ [-0.61, 2.29] & 0.71\\
+H4 dominance q=3 (K1) & 0.0112 & 0.00646 & 0.443 & $-0.40$ [-2.04, 0.58] & 0.70\\
+H5 two-factor rule met & 12/13 & 13/16 & 0.383 & OR 2.16 [0.27, 17.0] & --\\
+\midrule
+Negative control (A2) & Median LtR & Median NR+R & $p$ (MW) & AUROC & \\
+\midrule
+log RNA cells & 8.29 & 8.24 & 0.469 & 0.582 &\\
+TCR per T cell & 0.895 & 0.856 & 0.303 & 0.615 &\\
+TCR per RNA cell & 0.562 & 0.428 & 0.041 & 0.726 &\\
+\bottomrule
+\end{tabular}
+\end{table}

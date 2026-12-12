@@ -1,0 +1,22 @@
+\begin{table}[H]
+\caption{Amendment v14, A1: plasmode simulation on real cells (30 replicates; 96 training pseudo-patients from 20 real sources, 150 test pseudo-patients from the other 9). Mean AUROC and median calibration slope at 100 / 25 / 10\% test coverage. Paired differences with MCSE: \texttt{V14\_A1\_paired.csv}.}\label{tab:v14a1}
+\centering\footnotesize
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+& \multicolumn{3}{c}{AUROC} & \multicolumn{3}{c}{Calibration slope}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Model & 100\% & 25\% & 10\% & 100\% & 25\% & 10\%\\
+\midrule
+\multicolumn{7}{@{}l}{\textit{Signal: RNA only}}\\
+Naive, plain & 0.694 & 0.691 & 0.688 & 1.00 & 0.94 & 0.84\\
+Naive + K2 & 0.695 & 0.693 & 0.695 & 1.06 & 1.10 & 1.17\\
+K1, plain & 0.687 & 0.680 & 0.679 & 0.91 & 0.89 & 0.74\\
+K1 + K2 & 0.689 & 0.684 & 0.686 & 1.16 & 1.17 & 1.13\\
+\multicolumn{7}{@{}l}{\textit{Signal: all features}}\\
+Naive, plain & 0.617 & 0.622 & 0.620 & 0.69 & 0.68 & 0.52\\
+Naive + K2 & 0.624 & 0.631 & 0.628 & 0.74 & 0.75 & 0.77\\
+K1, plain & 0.641 & 0.632 & 0.624 & 0.60 & 0.61 & 0.65\\
+K1 + K2 & 0.642 & 0.640 & 0.631 & 0.83 & 0.98 & 0.91\\
+\bottomrule
+\end{tabular}
+\end{table}

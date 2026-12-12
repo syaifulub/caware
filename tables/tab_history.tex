@@ -1,0 +1,30 @@
+\begin{table}[H]
+\caption{Analysis history (Section S33): every plan, amendment and addition in order, with its timing relative to the data, its status and its bearing on the claims. Every amendment from v6 on was written and fingerprinted (SHA-256) before the analysis it describes was run; files and fingerprints are in the code repository. Only P1 is confirmatory.}\label{tab:history}
+\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{1.6cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{2.0cm}>{\raggedright\arraybackslash}X@{}}
+\toprule
+Step & Written & Content & Status & Bearing on the claims\\
+\midrule
+Earlier analysis (v3) & Before this study & 24 patients; eight configurations (S0--S8) & Exploratory & Not reused for inference\\
+SAP v4, frozen code & Before any real-data analysis & Theory, K1--K3, simulations, plan P1--P6 (S12) & Pre-specified & Defines the claims\\
+Amendment v5 & Before any real-data analysis & Estimand, confirmatory family (P1), controls (S21) & Pre-specified & P1 not significant ($p=0.066$)\\
+Amendment v6 & Before the run on real data & Other learners, MC-K2 (S28) & Exploratory & See S28\\
+Amendment v7 & Before analysing GSE273170 & External validation infeasible; outcome-free replacement (S29) & Deviation & Planned external validation lost\\
+Amendment v8 & After v7 results & Precision, variances, covariate shift, annotation (S30) & Post hoc & See S30\\
+Amendment v9 (+ addendum) & Before any GSE267097 file & Secondary external cohort, no-TCR sub-model (S34) & Pre-specified & Modest external discrimination\\
+Amendment v10 & After v9 results & Replication of P1; annotation sensitivity (S35) & Post hoc & P1 direction replicated (exploratory)\\
+Amendment v11 & After v10 results & Marker reliability, expanded-clone phenotype (S39) & Post hoc, exploratory & Markers reliable; nulls not due to noise\\
+Amendment v12 & After v11 results & Calibration intervals, stability, leakage, P1 effect size (S41) & Post hoc & Weakens: calibration advantage not demonstrable\\
+Amendment v13 & After v12 results & Closed-form variances and label-free curve (S42) & Post hoc (computing) & Predictions unchanged; faster\\
+Amendment v14 & After v13 results & Measurement model on real samples; plasmode (S43) & Post hoc & Supports the measurement model\\
+Amendment v15 & After v14 results & Clonal similarity network feature (S44) & Post hoc & Reliable after rarefaction; not predictive\\
+Amendment v16 & After v15 results & Replication in GSE267097, stability, reverse validation, multiverse (S46) & Post hoc & Measurement model replicated; real calibration gain not shown\\
+Amendment v17 & After v16 results & Proposition~2 against observed calibration (S47) & Post hoc, criteria fixed in advance & Supports Proposition~2 (conventional model)\\
+Amendment v18 & After v17 results & Proposition-2 QC curve; naive gap (S48) & Post hoc; one unplanned diagnostic & Corrects S47; naive gap unexplained\\
+Amendment v19 & After v18 results & Correlated errors; penalty sensitivity (S49) & Post hoc, criteria fixed in advance & Independence adequate; external result penalty-dependent\\
+Resource analyses & After all analyses & Computational cost; samples meeting the depth specification (S40) & Post hoc, descriptive & Descriptive\\
+Simulation additions & After the main simulation & Learner benchmark, asymmetric shift, annotation error (S28, S30, S31) & Post hoc, simulation & See sections\\
+Model report & After all analyses & Coefficients of the fitted model (S32) & Descriptive & Descriptive\\
+\bottomrule
+\end{tabularx}
+\end{table}

@@ -1,0 +1,28 @@
+\begin{table}[H]
+\caption{Amendment v16, V16-5: multiverse of the development analysis (nested LOPO). K1+K2 had the calibration slope closer to one in 12 of 18 specifications; the exceptions all used $C=0.5$, where both models were under-confident. Source: \texttt{V16\_5\_multiverse.csv}.}\label{tab:v16c}
+\centering\footnotesize
+\begin{tabular}{@{}lllcccc@{}}
+\toprule
+$C^\ast$ quantile & Variance & Penalty & AUROC naive & AUROC K1+K2 & Slope naive & Slope K1+K2\\
+\midrule
+1\% & bootstrap & inner CV & 0.764 & 0.793 & 0.68 & 0.76\\
+1\% & bootstrap & 0.5 & 0.745 & 0.731 & 1.43 & 1.68\\
+1\% & bootstrap & 5.0 & 0.798 & 0.812 & 0.74 & 0.98\\
+1\% & closed & inner CV & 0.764 & 0.798 & 0.68 & 0.76\\
+1\% & closed & 0.5 & 0.745 & 0.731 & 1.43 & 1.68\\
+1\% & closed & 5.0 & 0.798 & 0.817 & 0.74 & 0.98\\
+5\% & bootstrap & inner CV & 0.764 & 0.798 & 0.68 & 0.78\\
+5\% & bootstrap & 0.5 & 0.745 & 0.731 & 1.43 & 1.68\\
+5\% & bootstrap & 5.0 & 0.798 & 0.812 & 0.74 & 0.99\\
+5\% & closed & inner CV & 0.764 & 0.803 & 0.68 & 0.77\\
+5\% & closed & 0.5 & 0.745 & 0.731 & 1.43 & 1.68\\
+5\% & closed & 5.0 & 0.798 & 0.817 & 0.74 & 0.99\\
+10\% & bootstrap & inner CV & 0.764 & 0.803 & 0.68 & 0.78\\
+10\% & bootstrap & 0.5 & 0.745 & 0.731 & 1.43 & 1.69\\
+10\% & bootstrap & 5.0 & 0.798 & 0.822 & 0.74 & 1.00\\
+10\% & closed & inner CV & 0.764 & 0.803 & 0.68 & 0.78\\
+10\% & closed & 0.5 & 0.745 & 0.731 & 1.43 & 1.69\\
+10\% & closed & 5.0 & 0.798 & 0.817 & 0.74 & 1.00\\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,16 @@
+\begin{table}[H]
+\caption{Real repertoires (GSE290722, 27 patients with $\ge100$ TCRs; 24 for the entropy, which needs coverage above $C^\ast$): ratio of the K2 bootstrap variance ($B=64$, mean of 20 samples) to the true sampling variance (300 independent samples of the same size drawn from the patient's observed clone frequencies). Median (IQR) over patients; 1 = calibrated.}\label{tab:real_var}
+\centering\footnotesize
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Descriptor & Own depth & 25\% depth\\
+\midrule
+evenness (plug-in) & 1.06 (0.97--1.48) & 1.04 (0.92--2.02)\\
+Gini-Simpson (plug-in) & 1.13 (1.01--1.33) & 1.16 (1.04--2.71)\\
+top-clone fraction (plug-in) & 1.08 (0.96--1.15) & 1.20 (1.03--1.36)\\
+Shannon at C* (K1) & 0.93 (0.69--1.16) & 0.93 (0.67--1.17)\\
+Gini-Simpson unbiased (K1) & 1.11 (0.96--1.35) & 1.09 (1.04--2.83)\\
+dominance q=3 (K1) & 1.00 (0.92--1.17) & 1.04 (0.96--1.19)\\
+\bottomrule
+\end{tabular}
+\end{table}

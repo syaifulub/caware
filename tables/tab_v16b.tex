@@ -1,0 +1,16 @@
+\begin{table}[H]
+\caption{Amendment v16, V16-3: calibration stability on real samples. Relative slope = calibration slope with held-out samples subsampled to fraction $f$ over the slope at full depth; median over 20 subsampling seeds (95\% interval from 200 stratified patient bootstrap resamples per seed). Last column: share of resamples in which K1+K2 kept more of its slope than the naive model. Development: nested LOPO, full model; GSE267097: no-TCR sub-model trained on all development patients. Source: \texttt{V16\_3\_stability.csv}.}\label{tab:v16b}
+\centering\footnotesize
+\begin{tabular}{@{}llccc@{}}
+\toprule
+Cohort & $f$ & Naive & K1+K2 & Share K1+K2 better\\
+\midrule
+development & 50\% & 0.99 (0.71 to 1.38) & 0.98 (0.69 to 1.19) & 0.41\\
+development & 25\% & 0.98 (0.44 to 1.56) & 0.96 (0.48 to 1.42) & 0.49\\
+development & 10\% & 0.90 (0.26 to 2.04) & 0.89 (0.10 to 1.64) & 0.42\\
+GSE267097 & 50\% & 1.11 ($-$2.37 to 4.35) & 0.87 ($-$0.71 to 3.46) & 0.42\\
+GSE267097 & 25\% & 0.85 ($-$3.46 to 6.12) & 0.50 ($-$4.01 to 5.73) & 0.39\\
+GSE267097 & 10\% & 1.15 ($-$7.18 to 8.70) & 0.41 ($-$5.25 to 7.19) & 0.38\\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,25 @@
+\begin{table}[t]
+\caption{Ablation of K2 in scenario B (as Supplementary Table S1): mean AUROC, mean Brier score and median calibration slope at full and 10\% test coverage. K2: error propagation; SIMEX: corrected coefficients.}\label{tab:ablation}
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}l l c c c c c c@{}}
+\toprule
+ & & \multicolumn{3}{c}{Full coverage} & \multicolumn{3}{c}{10\% coverage}\\
+\cmidrule(lr){3-5}\cmidrule(l){6-8}
+$n$ & Model & AUROC & Brier & Slope & AUROC & Brier & Slope\\
+\midrule
+24 & Naive (previous pipeline) & 0.696 & 0.215 & 0.95 & 0.666 & 0.232 & 0.61\\
+24 & Naive, SIMEX coefficients & 0.696 & 0.215 & 0.95 & 0.666 & 0.233 & 0.63\\
+24 & Naive + K2 & 0.697 & 0.214 & 1.00 & 0.688 & 0.214 & 1.10\\
+24 & K1 & 0.699 & 0.212 & 0.97 & 0.689 & 0.217 & 0.88\\
+24 & K1 + K2 (proposed) & 0.700 & 0.212 & 1.01 & 0.689 & 0.212 & 1.11\\
+24 & K1 + K2 + SIMEX & 0.700 & 0.212 & 0.99 & 0.690 & 0.212 & 1.09\\
+\addlinespace
+96 & Naive (previous pipeline) & 0.741 & 0.190 & 1.01 & 0.708 & 0.206 & 0.72\\
+96 & Naive, SIMEX coefficients & 0.741 & 0.190 & 1.01 & 0.708 & 0.206 & 0.69\\
+96 & Naive + K2 & 0.742 & 0.190 & 1.05 & 0.728 & 0.193 & 1.12\\
+96 & K1 & 0.742 & 0.190 & 1.04 & 0.727 & 0.195 & 0.88\\
+96 & K1 + K2 (proposed) & 0.742 & 0.190 & 1.08 & 0.728 & 0.193 & 1.09\\
+96 & K1 + K2 + SIMEX & 0.741 & 0.191 & 1.06 & 0.726 & 0.194 & 1.08\\
+\bottomrule
+\end{tabular}
+\end{table}

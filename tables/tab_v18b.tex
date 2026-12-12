@@ -1,0 +1,19 @@
+\begin{table}[H]
+\caption{Amendment v18, Part B (post hoc): why Proposition~2 over-predicts the naive model's calibration loss (development cohort, LOPO, 20 subsampling seeds; outcome-free except the observed column). Noise: added variance of the linear predictor, predicted from the within-patient variances ($\sum_j\beta_j^2V_{ij}(1/f-1)$) and measured across seeds. $c$: slope of the mean subsampled predictor on the full-depth predictor (1 = no drift-induced stretching). Empirical: outcome-free relative slope $\operatorname{Cov}(\eta_1,\eta_f)/\operatorname{Var}(\eta_f)$. Observed: S47. Source: \texttt{V18\_B\_decomposition.csv}.}\label{tab:v18b}
+\centering\footnotesize
+\begin{tabular}{@{}llccccccc@{}}
+\toprule
+ & & \multicolumn{3}{c}{Noise variance} & & \multicolumn{3}{c}{Relative slope}\\
+\cmidrule(lr){3-5}\cmidrule(lr){7-9}
+Model & $f$ & Predicted & Measured & Ratio & $c$ & Prop.~2 & Empirical & Observed\\
+\midrule
+Naive (plug-in) & 50\% & 0.18 & 0.07 & 0.38 & 1.29 & 0.94 & 0.75 & 0.99\\
+ & 25\% & 0.54 & 0.21 & 0.38 & 1.42 & 0.85 & 0.67 & 0.98\\
+ & 10\% & 1.61 & 0.58 & 0.36 & 1.43 & 0.66 & 0.65 & 0.90\\
+\addlinespace
+K1, conventional fit & 50\% & 0.11 & 0.15 & 1.31 & 1.00 & 0.97 & 0.98 & 0.93\\
+ & 25\% & 0.33 & 0.36 & 1.09 & 1.00 & 0.92 & 0.96 & 0.91\\
+ & 10\% & 1.00 & 1.02 & 1.02 & 0.96 & 0.81 & 0.91 & 0.77\\
+\bottomrule
+\end{tabular}
+\end{table}

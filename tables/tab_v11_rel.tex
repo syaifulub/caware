@@ -1,0 +1,24 @@
+\begin{table}[H]
+\caption{Amendment v11, V11-1 (post hoc, outcome-free): reliability of biological markers. $\rho=\tau^2/\sigma^2$ per unit of the marker's denominator (95\% CI over patients); units and total cells needed for reliability $\lambda=n\rho/(1+n\rho)\ge0.8$ and $0.9$; median $\lambda$ at the observed depth; share of patients with $\lambda\ge0.8$; $\lambda$ for a sample of 324 cells (10\% of the simulated training depth). Development: source annotation, 32 patients; external (GSE267097): marker annotation, 40 patients.}\label{tab:v11rel}
+\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llrrrrrrr@{}}
+\toprule
+ & & & \multicolumn{2}{c}{Units for} & Cells for & Median & Share & $\lambda$ at\\
+Cohort & Marker (unit) & $\rho$ (95\% CI) & $\lambda{\ge}0.8$ & $\lambda{\ge}0.9$ & $\lambda{\ge}0.9$ & $\lambda$ & $\lambda{\ge}0.8$ & 324 cells\\
+\midrule
+Dev. & CD8 share (T cells) & 0.325 (0.214--0.505) & 12 & 28 & 45 & 0.999 & 1.00 & 0.98\\
+Dev. & Monocyte share (cells) & 0.366 (0.141--0.675) & 11 & 25 & 25 & 0.999 & 1.00 & 0.99\\
+Dev. & B-cell share (cells) & 3.773 (0.002--16.345) & 1 & 2 & 2 & 1.000 & 1.00 & 1.00\\
+Dev. & Memory/stem-like (CD8) & 0.210 (0.115--0.319) & 19 & 43 & 156 & 0.996 & 1.00 & 0.95\\
+Dev. & Exhaustion-like (CD8) & 0.030 (0.018--0.044) & 133 & 300 & 1,097 & 0.973 & 0.90 & 0.73\\
+Dev. & Cytotoxic (CD8) & 0.123 (0.070--0.175) & 33 & 73 & 268 & 0.993 & 1.00 & 0.92\\
+Dev. & TCR Gini--Simpson (TCRs) & 1.506 (0.224--4.338) & 3 & 6 & 12 & 1.000 & 1.00 & 1.00\\
+Ext. & CD8 share (T cells) & 0.127 (0.081--0.172) & 32 & 71 & 155 & 0.990 & 1.00 & 0.95\\
+Ext. & Monocyte share (cells) & 0.138 (0.079--0.197) & 29 & 65 & 65 & 0.996 & 1.00 & 0.98\\
+Ext. & B-cell share (cells) & 11.038 (1.283--55.594) & 0 & 1 & 1 & 1.000 & 1.00 & 1.00\\
+Ext. & Memory/stem-like (CD8) & 0.118 (0.066--0.170) & 34 & 76 & 357 & 0.977 & 0.95 & 0.89\\
+Ext. & Exhaustion-like (CD8) & 0.057 (0.034--0.079) & 70 & 159 & 745 & 0.953 & 0.92 & 0.80\\
+Ext. & Cytotoxic (CD8) & 0.094 (0.055--0.134) & 42 & 96 & 449 & 0.971 & 0.92 & 0.87\\
+\bottomrule
+\end{tabular}
+\end{table}

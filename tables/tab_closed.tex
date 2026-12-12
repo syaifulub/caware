@@ -1,0 +1,24 @@
+\begin{table}[H]
+\caption{Closed-form computation compared with the resampling it replaces (amendment v13). Ratios are medians over 40 simulated patients of the estimated to the true sampling variance, at own depth / 25\% of depth (criterion for adoption: 0.80--1.25). Prediction and cost rows: development cohort (29 patients) and scenario B simulation ($n=96$, 100 replicates); times on one process of the two-core session machine.}\label{tab:closed}
+\centering\footnotesize
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{3.4cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+ & Resampling (frozen pipeline) & Closed form (v13)\\
+\midrule
+\multicolumn{3}{@{}l}{\textit{Variance accuracy (ratio to true variance)}}\\
+RNA means, composition & Bootstrap, $O(Bn)$: 0.98--1.03 & $s^2/n$, multinomial, delta CLR, $O(n)$: 0.90--1.14\\
+Unbiased Gini--Simpson & Bootstrap: 1.10 / 1.45 & Exact U-statistic, main-text Eq.~4: 0.97 / 1.02\\
+Dominance ($q=3$) & Bootstrap: 1.02 / 1.04 & Order-3 U-statistic and delta: 0.94 / 0.85\\
+Entropy at $C^\ast$ & Assemblage bootstrap: 0.62 / 1.08 & Delta method failed (0.02 / 0.01); bootstrap kept\\
+\addlinespace
+\multicolumn{3}{@{}l}{\textit{Effect on K1+K2 and cost}}\\
+Development, nested LOPO & AUROC 0.798, slope 0.78 & AUROC 0.803, slope 0.77; largest $|\Delta p|$ 0.022\\
+Simulation, 10\% coverage & AUROC 0.728, slope 1.09 & AUROC 0.732, slope 1.10\\
+Features per patient & 0.158 s & 0.060 s\\
+\addlinespace
+\multicolumn{3}{@{}l}{\textit{Label-free depth--performance curve}}\\
+Method and cost & Subsampling, 5 fractions $\times$ 3 seeds; 54 s for 29 samples & Analytic, $O(Nd+N^2)$; 3.8 s\\
+Relative slope at 10\% (simulation) & 0.83 (observed 0.85) & 0.82 (median $|\Delta|$ to subsampling 0.012)\\
+\bottomrule
+\end{tabularx}
+\end{table}

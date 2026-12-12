@@ -1,0 +1,18 @@
+\begin{table}[H]
+\caption{Amendment v18, Part A (post hoc): Proposition-2 label-free curve against the current curve. Simulation: 50 replicates of V13-4 (96 training patients), median relative calibration slope and median absolute error against the observed (outcome-based) relative slope. Real data: both curves for the model fitted on all 29 development patients, as the tool runs. Source: \texttt{V18\_A\_summary.json}.}\label{tab:v18a}
+\centering\footnotesize
+\begin{tabular}{@{}llcccc@{}}
+\toprule
+Features & Setting & Proposition-2 curve & Current curve & Observed & Error (Prop.~2 / current)\\
+\midrule
+K1 & Simulation, 25\% & 0.92 & 0.92 & 0.94 & 0.030 / 0.031\\
+ & Simulation, 10\% & 0.80 & 0.82 & 0.85 & \\
+Naive & Simulation, 25\% & 0.93 & 0.93 & 0.89 & 0.093 / 0.093\\
+ & Simulation, 10\% & 0.82 & 0.84 & 0.62 & \\
+\addlinespace
+K1 & Real, all 29, 50\% & 0.91 & 0.92 & -- & \\
+ & Real, all 29, 25\% & 0.80 & 0.82 & -- & \\
+ & Real, all 29, 10\% & 0.61 & 0.63 & -- & \\
+\bottomrule
+\end{tabular}
+\end{table}

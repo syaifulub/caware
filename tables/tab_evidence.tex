@@ -1,0 +1,17 @@
+\begin{table}[t]
+\caption{Summary of the evidence. Strength: support for the claim as stated, not effect size. Analyses after the frozen plan (Supplementary S41--S49) were fingerprinted before they were run and changed no model or primary outcome.}\label{tab:evidence}
+\centering\footnotesize
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{3.6cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{2.6cm}@{}}
+\toprule
+Claim & Evidence & Strength\\
+\midrule
+The measurement model holds on real samples & Subsample variances scale as $(fn)^{-1}$ and means do not move, in both cohorts (Section~\ref{sec:res_realcell}) & Strong (outcome-free, replicated)\\
+Calibration loss under coverage shift is predictable in closed form & Proposition~2 matched simulated slopes within 0.017 and, without outcomes, a conventional model on subsampled real samples within 0.04 (Sections~\ref{sec:res_theory}, \ref{sec:res_closed}) & Strong (simulation); confirmed on real samples\\
+Closed-form computation is accurate and fast & Variance ratios 0.85--1.14; K1+K2 predictions unchanged; quality-control curve 14 times faster & Strong (descriptive)\\
+K1+K2 is a safe default under coverage loss & Synthetic simulation (slope 1.09 versus 0.72 at 10\% coverage); plasmode (1.13--1.17 versus 0.84), partly replicated; no difference on the reliable real samples (Section~\ref{sec:res_real}) & Strong in simulation; no gain in real data, as predicted\\
+Depth-invariant descriptors remove depth drift & Synthetic (1.65 versus 0.001 SD); real repertoires (confirmatory $p=0.066$; combined with a replication $p=0.017$, post hoc); network connectivity & Moderate on real data\\
+K1+K2 discriminates better & $+0.019$ AUROC in simulation; plasmode within Monte Carlo error; real gain reversed under fourfold and reverse validation; penalty-dependent externally (S49) & Weak\\
+Baseline biology predicts long-term response & No hypothesis survived correction; markers were measured reliably & Not supported (underpowered)\\
+\bottomrule
+\end{tabularx}
+\end{table}

@@ -1,0 +1,14 @@
+\begin{table}[H]
+\caption{Structure of the simulation study following the ADEMP framework~\cite{morris2019}.}\label{tab:ademp}
+\centering\footnotesize
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.6cm} >{\raggedright\arraybackslash}p{11.6cm}@{}}
+\toprule
+Aims & (1) Depth dependence of repertoire descriptors; (2) spurious discrimination from depth; (3) discrimination and calibration of models trained at full coverage under coverage shift; (4) contribution of each K2 component and of SIMEX; (5) calibration of bootstrap variances; (6) agreement of theory and label-free diagnostics with simulation; (7) robustness to the generative model, learner and penalty; (8) precision and power of the pre-specified real-data analyses.\\
+Data-generating mechanisms & Cell-level model with three latent traits (Section 2.6); scenarios A (no biology, depth-confounded), B (biology, no confounding), C (confounding in training only); test coverage 100/50/25/10\%; heterogeneous failure; five alternative generative models; Gaussian model for the theory checks.\\
+Estimands & Test AUROC, Brier score and calibration slope of each model on independent test patients; paired differences from the previous pipeline; descriptor drift (between-patient SD); attenuation and relative error of coefficients; ratio of bootstrap to true sampling variance; power and interval widths for the real-data plan.\\
+Methods & Naive (V3E-like), V3F-like, naive+K2, K1, K1+K2, SIMEX variants, coverage-only, oracle; random forest and fixed-penalty variants.\\
+Performance measures & Means over training replicates with Monte Carlo standard errors (MCSE $=$ SD$/\sqrt{R}$; $R=200$ for $n=24$, 100 for $n=96$ unless stated); 2.5th--97.5th percentiles and share of replicates favouring a model for paired differences. The largest MCSE of a mean AUROC was 0.005 and of a paired AUROC difference 0.003.\\
+Timing of analyses & Pre-specified: scenarios A--C, coverage levels, models and estimands of aims 1--4. Added post hoc: heterogeneous failure (aim 3). Added after an internal review: bootstrap-variance calibration (aim 5), theory checks (aim 6), alternative generative models, learner and penalty (aim 7), power (aim 8), the depth specification, calibration and clinical utility (integrated calibration index, net benefit) and the seven-parameter K1+K2 model. The variance check introduced the assemblage bootstrap, after which all simulations were rerun with unchanged seeds.\\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,23 @@
+\begin{table}[H]
+\caption{Random cell-annotation error in simulation (scenario B, full coverage; Section S31). A fraction $q$ of cells receive a label drawn at random from the five types, in both cohorts (matched) or only in the test cohort (shifted). Mean AUROC (median calibration slope); 100 ($n=24$) and 50 ($n=96$) replicates.}\label{tab:annot_sim}
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lllcccc@{}}
+\toprule
+Setting & $n$ & Model & $q=0$ & 0.1 & 0.2 & 0.3\\
+\midrule
+matched & 24 & Naive (plain) & 0.701 (1.03) & 0.707 (1.05) & 0.707 (1.03) & 0.710 (1.03)\\
+ &  & K1 (plain) & 0.700 (1.00) & 0.707 (1.03) & 0.707 (1.04) & 0.710 (1.04)\\
+ &  & K1 + K2 & 0.700 (1.04) & 0.708 (1.08) & 0.707 (1.07) & 0.711 (1.09)\\
+ & 96 & Naive (plain) & 0.740 (1.09) & 0.741 (1.10) & 0.737 (1.08) & 0.742 (1.10)\\
+ &  & K1 (plain) & 0.740 (1.07) & 0.743 (1.08) & 0.743 (1.08) & 0.746 (1.11)\\
+ &  & K1 + K2 & 0.740 (1.10) & 0.743 (1.11) & 0.744 (1.14) & 0.747 (1.15)\\
+\midrule
+shifted & 24 & Naive (plain) & 0.701 (1.03) & 0.700 (1.06) & 0.696 (1.09) & 0.691 (1.06)\\
+ &  & K1 (plain) & 0.700 (1.00) & 0.700 (1.03) & 0.696 (1.06) & 0.692 (1.05)\\
+ &  & K1 + K2 & 0.700 (1.04) & 0.701 (1.10) & 0.699 (1.12) & 0.696 (1.11)\\
+ & 96 & Naive (plain) & 0.740 (1.09) & 0.738 (1.11) & 0.734 (1.14) & 0.729 (1.19)\\
+ &  & K1 (plain) & 0.740 (1.07) & 0.740 (1.10) & 0.736 (1.12) & 0.732 (1.13)\\
+ &  & K1 + K2 & 0.740 (1.10) & 0.741 (1.15) & 0.738 (1.18) & 0.736 (1.23)\\
+\bottomrule
+\end{tabular}
+\end{table}

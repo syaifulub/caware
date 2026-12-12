@@ -1,0 +1,20 @@
+\begin{table}[H]
+\caption{All development models (numerical values behind main-text Fig.~6; Section S27). Development cohort (GSE290722, 29 patients, 13 LtR): nested LOPO with 95\% stratified bootstrap intervals (2,000 resamples), repeated stratified fourfold AUROC (20 repeats, mean (SD)) and calibration slope. Label-permutation test of K1+K2 (199 permutations of the full nested pipeline): $p=0.005$. AP: average precision.}\label{tab:realfull}
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\textwidth}{@{}X c c c c c@{}}
+\toprule
+Model & LOPO AUROC [95\% CI] & AP & Brier & Slope & Fourfold AUROC\\
+\midrule
+Naive, group-balanced (V3E-like) & 0.764 [0.56, 0.92] & 0.778 & 0.198 & 0.68 & 0.717 (0.071)\\
+V3F-like & 0.803 [0.62, 0.94] & 0.820 & 0.184 & 0.68 & 0.754 (0.072)\\
+Naive + K2 & 0.788 [0.60, 0.94] & 0.798 & 0.189 & 0.78 & 0.732 (0.066)\\
+K1 & 0.788 [0.60, 0.95] & 0.824 & 0.177 & 0.71 & 0.703 (0.077)\\
+K1 + K2 (proposed) & 0.798 [0.60, 0.96] & 0.830 & 0.172 & 0.78 & 0.707 (0.077)\\
+K1 + K2 + SIMEX & 0.803 [0.61, 0.95] & 0.834 & 0.175 & 0.75 & 0.702 (0.071)\\
+Coverage only (TCR per RNA cell) & 0.630 [0.41, 0.82] & 0.542 & 0.242 & 0.61 & 0.644 (0.042)\\
+Coverage only (TCR per T cell) & 0.495 [0.27, 0.71] & 0.442 & 0.271 & 0.21 & 0.587 (0.043)\\
+Single feature: CD8 share & 0.697 [0.49, 0.88] & 0.614 & 0.237 & 0.50 & 0.663 (0.034)\\
+Single feature: CD8-specific \textit{CD8A} & 0.639 [0.42, 0.84] & 0.584 & 0.245 & 0.43 & 0.658 (0.039)\\
+\bottomrule
+\end{tabularx}
+\end{table}

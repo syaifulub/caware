@@ -1,0 +1,31 @@
+\begin{table}[H]
+\caption{TRIPOD+AI checklist~\cite{collins2024} by item group. R: reported; P: planned, to be completed with the real-data results; T: to be completed by the author (code URL); NA: not applicable or not assessable.}\label{tab:tripod}
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{4.2cm} l >{\raggedright\arraybackslash}p{7.2cm} c@{}}
+\toprule
+Topic & Items & Where & Status\\
+\midrule
+Title, abstract & 1--2 & Title; Abstract & R\\
+Background, objectives & 3a--c, 4 & Sec. 1 & R\\
+Data source, participants & 5a--b, 6a--c & Sec. 2.1, 2.7; S12; S21 & R/P\\
+Data preparation & 7 & Sec. 2.1, 2.3; \texttt{run\_real\_data.py} & R\\
+Outcome & 8a--c & Sec. 2.1, 2.7; S21 (estimand) & R\\
+Predictors & 9a--c & Table 1; Sec. 2.2--2.4 & R\\
+Sample size & 10 & Sec. 2.7, 3.8; Tables S8, S9 & R\\
+Missing data & 11 & S21 & R\\
+Analytical methods & 12a--g & Sec. 2.3--2.7; S11--S12 & R\\
+Class imbalance & 13 & Sec. 2.7 (stratified folds; no resampling) & R\\
+Fairness & 14 & not assessable: no sociodemographic data in GEO & NA\\
+Model output & 15 & probabilities (K2), Sec. 2.4 & R\\
+Training vs evaluation & 16 & Sec. 2.7; S21 (GSE273170 differences) & R\\
+Ethics & 17 & Declarations & R\\
+Open science & 18a--f & Declarations; SAP S12, S21; code & R/T\\
+Patient and public involvement & 19 & none (secondary analysis) & R\\
+Participants, development & 20a--c & Table 1; real-data flow & P\\
+Model specification, performance & 21--23 & Tables 2--4, S1--S11; real data & R/P\\
+Model updating & 24 & recalibration not planned; S21 & R\\
+Interpretation, limitations & 25--26 & Sec. 4.1, 4.2, 4.5 & R\\
+Usability & 27a--c & Sec. 4.3; S20 (QC tool) & R\\
+\bottomrule
+\end{tabular}
+\end{table}

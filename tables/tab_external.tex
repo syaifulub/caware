@@ -1,0 +1,21 @@
+\begin{table}[H]
+\caption{External cohort GSE273170, baseline samples (amendment v7; Section S29). Top: coverage profile (E1) with the percentile among the 29 development patients in parentheses, and the QC report (E2): K1+K2 reliability score $s$ (development LOPO median 0.17, maximum 1.29) and probability (development minimum 0.005). Bottom: external-matched coverage shift in the development cohort (E3): held-out samples subsampled to 74\% of RNA cells and 17\% of TCRs (external/development medians), nested LOPO, three seeds; relative slope = slope at external depth / slope at full depth.}\label{tab:external}
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+Sample & RNA cells & TCR cells & TCR/RNA & TCR/T cell & $\hat C$ & $s$ & $\hat p$ (K1+K2)\\
+\midrule
+CAR122 & 2,942 (28) & -- & -- & -- & -- & -- & --\\
+CAR147 & 2,511 (24) & 127 (7) & 0.05 (3) & 0.43 (3) & 0.32 (48) & 0.92 & 0.042\\
+CAR142 & 4,483 (55) & -- & -- & -- & -- & -- & --\\
+CAR138 & 3,368 (38) & 450 (17) & 0.13 (7) & 0.55 (10) & 0.89 (97) & 0.97 & $<$0.001\\
+CAR139 & 1,991 (21) & 391 (17) & 0.20 (14) & 0.61 (14) & 0.63 (83) & 0.95 & 0.006\\
+\midrule
+Model (development cohort) & \multicolumn{2}{c}{Slope full / external} & Relative slope & \multicolumn{2}{c}{Label-free predicted} & \multicolumn{2}{c}{AUROC full / change}\\
+\midrule
+Naive (plain) & \multicolumn{2}{c}{0.68 / 0.65} & 0.95 & \multicolumn{2}{c}{0.96} & \multicolumn{2}{c}{0.764 / +0.006}\\
+K1 (plain) & \multicolumn{2}{c}{0.71 / 0.64} & 0.90 & \multicolumn{2}{c}{1.00} & \multicolumn{2}{c}{0.788 / -0.006}\\
+K1 + K2 & \multicolumn{2}{c}{0.78 / 0.69} & 0.88 & \multicolumn{2}{c}{--} & \multicolumn{2}{c}{0.798 / -0.018}\\
+\bottomrule
+\end{tabular}
+\end{table}

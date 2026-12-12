@@ -1,0 +1,20 @@
+\begin{table}[H]
+\caption{Calibration of the within-patient bootstrap variance (64 resamples): ratio of the bootstrap variance to the true sampling variance from 60 independent measurements of the same patient at fixed depth (40 simulated patients; median and IQR over patients and genes). For the coverage-standardized entropy, the ratio for the ordinary observation bootstrap is given in brackets; K1 uses an assemblage bootstrap for this descriptor.}\label{tab:variance}
+\centering\footnotesize
+\begin{tabular}{@{}l c c@{}}
+\toprule
+Descriptor & Own depth & 25\% of depth\\
+\midrule
+RNA means, all cells (6 genes) & 1.02 (0.89--1.15) & 0.99 (0.88--1.14)\\
+RNA means, CD8 cells (6 genes) & 0.98 (0.87--1.12) & 1.03 (0.88--1.22)\\
+Composition proportions (naive) & 1.02 (0.92--1.15) & 0.98 (0.89--1.11)\\
+Composition CLR (K1) & 1.01 (0.87--1.15) & 0.99 (0.89--1.13)\\
+evenness (naive) & 0.94 (0.75--1.06) & 1.08 (0.88--1.32)\\
+Gini-Simpson plug-in (naive) & 1.05 (0.91--1.35) & 1.39 (1.12--2.43)\\
+top-clone fraction (naive) & 0.97 (0.81--1.10) & 1.03 (0.86--1.14)\\
+Shannon entropy at $C^\ast$ (K1) & 0.62 (0.45--0.94) [0.35] & 1.08 (0.65--1.60) [0.16]\\
+Gini-Simpson unbiased (K1) & 1.10 (0.91--1.40) & 1.45 (1.08--2.32)\\
+dominance ($q=3$) (K1) & 1.02 (0.82--1.21) & 1.04 (0.84--1.33)\\
+\bottomrule
+\end{tabular}
+\end{table}

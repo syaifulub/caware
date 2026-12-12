@@ -1,0 +1,35 @@
+\begin{table}[H]
+\caption{Post hoc checks of the external-matched result (amendment v8; Section S30). Top: simulation with the same asymmetric shift (median calibration slope relative to full coverage; label-free predicted value in parentheses for plain models; 100 and 50 replicates). Bottom: real cohort, calibration-slope drop (full minus shifted, mean of three seeds) with paired patient-bootstrap 95\% intervals, and performance with development cells re-annotated by the external marker rule.}\label{tab:v8}
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lllcccc@{}}
+\toprule
+ & & & \multicolumn{4}{c}{Retained (RNA / TCR)}\\
+\cmidrule(l){4-7}
+Scenario & $n$ & Model & 25 / 25\% & 74 / 17\% & 100 / 17\% & 17 / 100\%\\
+\midrule
+B & 24 & Naive (plain) & 0.90 (0.88) & 0.83 (0.83) & 0.86 (0.84) & 0.93 (0.93)\\
+ &  & K1 (plain) & 0.94 (0.91) & 1.00 (0.96) & 1.00 (0.96) & 0.91 (0.92)\\
+ &  & K1 + K2 & 1.04 & 1.05 & 1.04 & 0.99\\
+ & 96 & Naive (plain) & 0.92 (0.93) & 0.92 (0.91) & 0.94 (0.91) & 0.94 (0.93)\\
+ &  & K1 (plain) & 0.95 (0.94) & 1.00 (0.97) & 0.99 (0.97) & 0.93 (0.92)\\
+ &  & K1 + K2 & 1.03 & 1.03 & 1.02 & 1.01\\
+\midrule
+C & 24 & Naive (plain) & 0.98 (0.90) & 0.90 (0.89) & 0.93 (0.89) & 0.93 (0.94)\\
+ &  & K1 (plain) & 1.01 (0.93) & 0.94 (0.96) & 0.97 (0.97) & 0.92 (0.92)\\
+ &  & K1 + K2 & 1.04 & 0.99 & 0.99 & 0.97\\
+ & 96 & Naive (plain) & 1.04 (0.93) & 0.97 (0.92) & 0.97 (0.92) & 0.94 (0.95)\\
+ &  & K1 (plain) & 1.00 (0.95) & 0.95 (0.95) & 0.96 (0.96) & 0.95 (0.95)\\
+ &  & K1 + K2 & 1.06 & 1.02 & 1.03 & 1.00\\
+\midrule
+\multicolumn{3}{@{}l}{Real cohort: slope drop (95\% CI)} & \multicolumn{2}{c}{external-matched} & \multicolumn{2}{c}{25 / 25\% (P5)}\\
+\multicolumn{3}{@{}l}{\quad Naive (plain)} & \multicolumn{2}{c}{0.03 (-0.10 to 0.32)} & \multicolumn{2}{c}{0.07 (-0.11 to 0.58)}\\
+\multicolumn{3}{@{}l}{\quad K1 (plain)} & \multicolumn{2}{c}{0.07 (0.01 to 0.77)} & \multicolumn{2}{c}{0.11 (-0.04 to 1.05)}\\
+\multicolumn{3}{@{}l}{\quad K1 + K2} & \multicolumn{2}{c}{0.09 (0.00 to 0.70)} & \multicolumn{2}{c}{-0.02 (-0.17 to 0.39)}\\
+\midrule
+\multicolumn{3}{@{}l}{Re-annotated development cells} & AUROC & Slope & \multicolumn{2}{c}{Relative slope, external-matched}\\
+\multicolumn{3}{@{}l}{\quad Naive (plain)} & 0.683 & 0.22 & \multicolumn{2}{c}{1.48}\\
+\multicolumn{3}{@{}l}{\quad K1 (plain)} & 0.649 & 0.21 & \multicolumn{2}{c}{0.92}\\
+\multicolumn{3}{@{}l}{\quad K1 + K2} & 0.635 & 0.15 & \multicolumn{2}{c}{0.86}\\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,13 @@
+\begin{table}[H]
+\caption{Exploratory TCR-only models (not pre-specified; 29 patients). Repeated stratified fourfold AUROC (20 repeats) is the primary estimate here, because LOPO gives degenerate AUROC (0.00) for models whose predictions stay near the training prevalence. Coverage shift: held-out repertoires subsampled to 25\% and 10\% (three seeds), LOPO. $\rho$: Spearman correlation of LOPO predictions with log TCR count. n.e.: not estimable (near-constant predictions).}\label{tab:real_tcr}
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+Model & Fourfold AUROC (SD) & \multicolumn{3}{c}{LOPO AUROC at 100/25/10\%} & Slope 100\% & $\rho$\\
+\midrule
+Plug-in TCR (plain) & 0.65 (0.06) & 0.62 & 0.59 & 0.54 & 0.32 & $+0.22$\\
+K1 TCR (plain) & 0.49 (0.09) & 0.00 & 0.04 & 0.04 & n.e. & $-0.31$\\
+K1+K2 TCR & 0.49 (0.09) & 0.00 & 0.04 & 0.04 & n.e. & $-0.33$\\
+\bottomrule
+\end{tabular}
+\end{table}

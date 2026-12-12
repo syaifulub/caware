@@ -1,0 +1,21 @@
+\begin{table}[H]
+\caption{Amendment v17: Proposition~2 against observed calibration on real samples (development cohort, nested LOPO). Predicted: relative calibration slope from Proposition~2 with $v_1=v_0/f$, computed from each fold's coefficients, between-patient variances and mean within-patient variances, median over folds (no outcomes used). Attenuation only: the variance ratio of the linear predictor without the $s_0/s_1$ factor. Open tool: the label-free curve of the QC tool. Observed: median over 20 subsampling seeds of slope at $f$ over slope at full depth, with pooled 95\% bootstrap interval. Source: \texttt{V17\_comparison.csv}.}\label{tab:v17}
+\centering\footnotesize
+\begin{tabular}{@{}llccccc@{}}
+\toprule
+Model & $f$ & Predicted & Attenuation only & Open tool & Observed (95\% interval) & $|\Delta|$\\
+\midrule
+K1, conventional fit & 50\% & 0.97 & 0.98 & 0.92 & 0.93 (0.61 to 1.21) & 0.04\\
+ & 25\% & 0.92 & 0.95 & 0.82 & 0.91 (0.36 to 1.40) & 0.01\\
+ & 10\% & 0.81 & 0.86 & 0.63 & 0.77 (0.14 to 2.00) & 0.04\\
+\addlinespace
+K1+K2 & 50\% & 1.00 & -- & -- & 0.98 (0.69 to 1.19) & 0.01\\
+ & 25\% & 0.99 & -- & -- & 0.96 (0.48 to 1.42) & 0.03\\
+ & 10\% & 0.99 & -- & -- & 0.89 (0.10 to 1.64) & 0.10\\
+\addlinespace
+Naive (plug-in; outside the theory) & 50\% & 0.94 & 0.97 & -- & 0.99 (0.71 to 1.38) & 0.04\\
+ & 25\% & 0.85 & 0.90 & -- & 0.98 (0.44 to 1.56) & 0.14\\
+ & 10\% & 0.66 & 0.76 & -- & 0.90 (0.26 to 2.04) & 0.24\\
+\bottomrule
+\end{tabular}
+\end{table}

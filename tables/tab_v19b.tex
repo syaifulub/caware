@@ -1,0 +1,32 @@
+\begin{table}[H]
+\caption{Amendment v19, Part B: sensitivity to the penalty. Top: external validation in GSE267097 of the no-TCR sub-models trained on all 29 development patients (AUROC with 95\% stratified bootstrap interval, calibration slope, calibration-in-the-large). Bottom: development nested LOPO at $C=50$ and under the one-standard-error rule (other penalties: S46, multiverse). Source: \texttt{V19\_B\_penalty.csv}.}\label{tab:v19b}
+\centering\footnotesize
+\begin{tabular}{@{}llccc@{}}
+\toprule
+Penalty & Model & AUROC & Slope & CITL\\
+\midrule
+\multicolumn{5}{@{}l}{\textit{External, GSE267097}}\\
+Inner CV (frozen) ($C=0.5$) & Naive & 0.645 (0.46--0.82) & 0.46 & -0.19\\
+ & K1, conventional & 0.623 (0.44--0.80) & 0.47 & -0.33\\
+ & K1+K2 & 0.593 (0.41--0.77) & 0.68 & 0.01\\
+\addlinespace
+One-SE rule ($C=0.05$) & Naive & 0.647 (0.46--0.82) & 3.28 & -0.02\\
+ & K1, conventional & 0.613 (0.43--0.79) & 3.26 & -0.04\\
+ & K1+K2 & 0.587 (0.40--0.76) & 2.66 & 0.02\\
+\addlinespace
+$C=5$ & Naive & 0.557 (0.36--0.76) & 0.08 & -1.42\\
+ & K1, conventional & 0.568 (0.38--0.76) & 0.10 & -1.97\\
+ & K1+K2 & 0.548 (0.36--0.73) & 0.18 & -1.19\\
+\addlinespace
+$C=50$ & Naive & 0.497 (0.31--0.69) & 0.01 & -4.58\\
+ & K1, conventional & 0.487 (0.31--0.69) & 0.01 & -5.00\\
+ & K1+K2 & 0.480 (0.30--0.67) & 0.01 & -3.86\\
+\addlinespace
+\multicolumn{5}{@{}l}{\textit{Development, nested LOPO (full models)}}\\
+$C=50$ & Naive & 0.803 & 0.37 & -0.44\\
+ & K1+K2 & 0.837 & 0.51 & -0.04\\
+One-SE rule & Naive & 0.769 & 0.84 & -0.13\\
+ & K1+K2 & 0.808 & 1.16 & -0.30\\
+\bottomrule
+\end{tabular}
+\end{table}

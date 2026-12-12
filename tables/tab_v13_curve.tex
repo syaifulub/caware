@@ -1,0 +1,16 @@
+\begin{table}[H]
+\caption{Amendment v13, V13-4: analytic label-free curve versus the subsampling estimate and the observed values (scenario B, $n=96$, 50 replicates; medians). Rel.\ slope: calibration slope of the plain model relative to full coverage; $\Delta$AUROC: change of the plain model's AUROC. Source: \texttt{V13\_4\_curve\_medians.csv}.}\label{tab:v13curve}
+\centering\footnotesize
+\begin{tabular}{@{}llcccccc@{}}
+\toprule
+& & \multicolumn{3}{c}{Rel.\ slope} & \multicolumn{3}{c}{$\Delta$AUROC}\\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+Features & Coverage & Analytic & Subsampling & Observed & Analytic & Subsampling & Observed\\
+\midrule
+K1 & 10\% & 0.82 & 0.83 & 0.85 & -0.034 & -0.018 & -0.015\\
+K1 & 25\% & 0.92 & 0.93 & 0.94 & -0.014 & -0.010 & -0.012\\
+naive & 10\% & 0.84 & 0.59 & 0.62 & -0.031 & -0.026 & -0.039\\
+naive & 25\% & 0.93 & 0.91 & 0.89 & -0.013 & -0.011 & -0.023\\
+\bottomrule
+\end{tabular}
+\end{table}

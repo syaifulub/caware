@@ -1,0 +1,31 @@
+\begin{table}[H]
+\caption{Amendment v12 (post hoc). (A) Calibration of the naive pipeline and K1+K2 with 95\% stratified bootstrap intervals (2,000 resamples) and paired differences (K1+K2 minus naive); development: nested LOPO predictions, 29 patients; GSE267097: no-TCR sub-model, 40 patients. CITL: calibration-in-the-large. (B) Prediction stability over 200 bootstrap refits of the full pipeline (development). (C) Permutation null and P1 effect size.}\label{tab:v12}
+\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lll@{}}
+\toprule
+\multicolumn{3}{@{}l}{(A) Calibration} \\
+Metric & Development & GSE267097\\
+\midrule
+Slope, naive & 0.68 (0.26 to 1.97) & 0.46 ($-$0.42 to 2.73)\\
+Slope, K1+K2 & 0.78 (0.26 to 2.73) & 0.63 ($-$0.71 to 2.34)\\
+Slope difference & 0.10 ($-$0.50 to 1.53) & 0.17 ($-$1.33 to 1.45)\\
+CITL, naive & $-$0.26 ($-$0.87 to 0.32) & $-$0.19 ($-$0.40 to $-$0.02)\\
+CITL, K1+K2 & $-$0.17 ($-$0.75 to 0.44) & 0.01 ($-$0.14 to 0.15)\\
+Brier, naive & 0.198 (0.130 to 0.270) & 0.246 (0.205 to 0.296)\\
+Brier, K1+K2 & 0.172 (0.099 to 0.258) & 0.246 (0.214 to 0.280)\\
+Brier difference & $-$0.026 ($-$0.081 to 0.032) & 0.000 ($-$0.033 to 0.027)\\
+\midrule
+\multicolumn{3}{@{}l}{(B) Prediction stability (development)} \\
+Model & Mean absolute change (max) & Median 95\% range width\\
+\midrule
+Naive & 0.153 (0.263) & 0.79\\
+K1+K2 & 0.173 (0.350) & 0.69\\
+\midrule
+\multicolumn{3}{@{}l}{(C) Leakage check and P1 effect size} \\
+\midrule
+Permuted LOPO AUROC, K1+K2 (199) & mean 0.38 & 95\% range 0.05--0.67\\
+P1 Hodges--Lehmann (SD), development & 0.018 & 95\% CI $-$0.005 to 0.192\\
+P1 Hodges--Lehmann (SD), GSE273170 & 0.090 & 95\% CI $-$0.006 to 0.173\\
+\bottomrule
+\end{tabular}
+\end{table}

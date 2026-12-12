@@ -1,0 +1,20 @@
+\begin{table}[H]
+\caption{External validation in GSE267097 (amendment v9; Section S34): RNA + composition sub-model (no TCR block) trained once on the 29 development patients and applied unchanged to 40 external patients (20 long-term responders). Development: nested LOPO of the same sub-models. AUROC with stratified bootstrap 95\% CI; CITL, calibration-in-the-large. Bottom: label-free predicted versus observed calibration slope of the plain models when external samples are subsampled to 25\% of cells (three seeds).}\label{tab:ext267}
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Sub-model & Development AUROC & External AUROC (95\% CI) & Brier & Slope & CITL\\
+\midrule
+Naive (plain) & 0.649 & 0.645 (0.46--0.81) & 0.246 & 0.46 & -0.19\\
+K1 (plain) & 0.606 & 0.623 (0.45--0.79) & 0.251 & 0.47 & -0.33\\
+K1 + K2 & 0.591 & 0.585 (0.41--0.76) & 0.246 & 0.63 & +0.01\\
+\midrule
+\multicolumn{6}{@{}l}{Paired AUROC difference, K1+K2 minus naive: -0.060 (-0.19 to 0.06)}\\
+\midrule
+P4 (25\% of cells) & \multicolumn{2}{c}{Observed slope, full $\to$ 25\%} & \multicolumn{3}{c}{Label-free predicted, full $\to$ 25\%}\\
+\midrule
+Naive (plain) & \multicolumn{2}{c}{0.46 $\to$ 0.22 (ratio 0.48)} & \multicolumn{3}{c}{0.57 $\to$ 0.34 (ratio 0.60)}\\
+K1 (plain) & \multicolumn{2}{c}{0.47 $\to$ 0.23 (ratio 0.48)} & \multicolumn{3}{c}{0.57 $\to$ 0.33 (ratio 0.57)}\\
+\bottomrule
+\end{tabular}
+\end{table}

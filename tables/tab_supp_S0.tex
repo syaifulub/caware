@@ -1,0 +1,17 @@
+\subsection*{S0. All eight configurations of the previous pipeline (P1--P24, nested LOPO)}
+\begin{center}\footnotesize
+\begin{tabular}{llcccccc}
+\toprule
+Code & Configuration\textsuperscript{a} & AUROC & AP & BA & Macro-F1 & Brier & Acc.\\
+\midrule
+V3A & RNA (global + CD8 means) & 0.6953 & 0.5011 & 0.6875 & 0.6571 & 0.2278 & 0.6667\\
+V3B & RNA with reliability shrinkage & 0.7188 & 0.5279 & 0.6562 & 0.6444 & 0.2262 & 0.6667\\
+V3C & Early fusion (unit weights) & 0.6797 & 0.5309 & 0.6875 & 0.6571 & 0.2277 & 0.6667\\
+V3D & Early fusion with shrinkage & 0.6875 & 0.5059 & 0.7188 & 0.6951 & 0.2332 & 0.7083\\
+V3E & Group-balanced fusion & 0.7266 & 0.7051 & 0.6875 & 0.6975 & 0.1978 & 0.7500\\
+V3F & Group-balanced + uncertainty & 0.7422 & 0.6636 & 0.6875 & 0.6975 & 0.1844 & 0.7500\\
+V3G & Immune-module early fusion & 0.6562 & 0.5997 & 0.6250 & 0.6080 & 0.2094 & 0.6250\\
+V3H & Immune-module + uncertainty & 0.6094 & 0.5588 & 0.5312 & 0.5312 & 0.2125 & 0.5833\\
+\bottomrule
+\end{tabular}\end{center}
+\noindent\textsuperscript{a}Descriptions follow the configuration codes recorded in the archived v3 result files (e.g.\ \texttt{V3B\_RNA20\_shrink}, \texttt{V3H\_module\_uncertainty}); the v3 scripts are not part of the present code archive, and these configurations are not used in any analysis of this paper. All eight were developed on the same patients; only V3A, V3C, V3E and V3F were reported in the previous main text.\par\medskip

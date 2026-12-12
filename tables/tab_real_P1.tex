@@ -1,0 +1,23 @@
+\begin{table}[H]
+\caption{Real data, GSE290722 pre-treatment leukapheresis (29 labelled patients; no outcomes used). Drift: mean change after random TCR subsampling, in between-patient SD (three seeds, frozen pipeline). $\rho$: Spearman correlation with log TCR count. Bottom: confirmatory test A0 (absolute standardized Gini--Simpson change at 25\%, plug-in vs K1; one-sided Wilcoxon signed-rank). Its single subsample depends on the seed and on the order in which patients are processed; rows below the first are sensitivity analyses added after the pre-specified result.}\label{tab:real_p1}
+\centering\footnotesize
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Descriptor & Drift 25\% & Drift 10\% & $\rho$ (log TCR) & $p$\\
+\midrule
+evenness (plug-in) & $+0.253$ & $+0.407$ & $-0.45$ & 0.015\\
+Gini-Simpson (plug-in) & $-0.274$ & $-0.522$ & $+0.26$ & 0.174\\
+top-clone fraction (plug-in) & $+0.173$ & $+0.286$ & $+0.10$ & 0.593\\
+Shannon at C* (K1) & $-0.034$ & $-0.112$ & $-0.17$ & 0.378\\
+Gini-Simpson unbiased (K1) & $+0.003$ & $-0.005$ & $-0.31$ & 0.099\\
+dominance q=3 (K1) & $-0.006$ & $-0.022$ & $+0.37$ & 0.049\\
+\midrule
+A0 test & \multicolumn{2}{c}{median change plug-in / K1} & $n$ & $p$\\
+Pre-specified (frozen loader order, seed 120) & \multicolumn{2}{c}{0.057 / 0.026} & 29 & 0.0658\\
+Numeric patient order, seed 120 & \multicolumn{2}{c}{0.040 / 0.014} & 29 & 0.0014\\
+Numeric order, amino-acid CDR3 & \multicolumn{2}{c}{0.040 / 0.014} & 29 & 0.0013\\
+Numeric order, 32 patients & \multicolumn{2}{c}{0.058 / 0.015} & 32 & 0.0003\\
+100 further seeds & \multicolumn{2}{c}{median $p$ 0.005 (IQR 0.002--0.012)} & 29 & 90\% $<0.05$\\
+\bottomrule
+\end{tabular}
+\end{table}

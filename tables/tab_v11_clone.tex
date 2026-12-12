@@ -1,0 +1,32 @@
+\begin{table}[H]
+\caption{Amendment v11, V11-2 and V11-3 (post hoc, exploratory). (A) CD8 T cells in expanded versus non-expanded clones (depth-standardized: 123 CD8 TCR cells per patient, 50 subsamples; 26 patients); Wilcoxon signed-rank, BH-FDR. (B) Expanded-clone metrics, LtR versus non-LtR (23 labelled patients, 12 LtR); AUROC with bootstrap 95\% CI, Mann--Whitney, BH-FDR. (C) AUROC of each RNA marker for LtR in the development and external cohorts.}\label{tab:v11clone}
+\centering\scriptsize
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+\multicolumn{6}{@{}l}{(A) Phenotype, expanded vs non-expanded clones}\\
+Program & Expanded & Non-expanded & Median $\Delta$ & Patients $\Delta>0$ & $q$\\
+\midrule
+Memory/stem-like CD8 & 0.101 & 0.360 & -0.216 & 0/26 & $<$0.001\\
+Exhaustion-like CD8 & 0.136 & 0.111 & +0.010 & 15/26 & 0.14\\
+Cytotoxic CD8 & 0.370 & 0.174 & +0.163 & 26/26 & $<$0.001\\
+\midrule
+\multicolumn{6}{@{}l}{(B) Outcome association}\\
+Metric & Median LtR & Median non-LtR & AUROC (95\% CI) & $p$ & $q$\\
+\midrule
+Expanded fraction & 0.482 & 0.392 & 0.53 (0.27--0.79) & 0.83 & 0.98\\
+Memory/stem-like (expanded) & 0.101 & 0.120 & 0.48 (0.23--0.73) & 0.93 & 0.98\\
+Exhaustion-like (expanded) & 0.165 & 0.148 & 0.59 (0.33--0.83) & 0.48 & 0.98\\
+Cytotoxic (expanded) & 0.450 & 0.383 & 0.49 (0.26--0.76) & 0.98 & 0.98\\
+\midrule
+\multicolumn{6}{@{}l}{(C) Cross-cohort direction (AUROC for LtR)}\\
+Marker & Development & $p$ & External & $p$ & Same sign\\
+\midrule
+CD8 share of T cells & 0.68 & 0.10 & 0.45 & 0.64 & no\\
+Monocyte share & 0.42 & 0.50 & 0.40 & 0.29 & yes\\
+B-cell share & 0.40 & 0.38 & 0.53 & 0.71 & no\\
+Memory/stem-like CD8 & 0.49 & 0.94 & 0.48 & 0.88 & yes\\
+Exhaustion-like CD8 & 0.66 & 0.17 & 0.55 & 0.62 & yes\\
+Cytotoxic CD8 & 0.58 & 0.48 & 0.47 & 0.77 & no\\
+\bottomrule
+\end{tabular}
+\end{table}

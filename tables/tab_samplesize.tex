@@ -1,0 +1,22 @@
+\begin{table}[H]
+\caption{Minimum development sample size~\cite{riley2020} at the development prevalence (13/29): criterion (i) expected shrinkage $\ge0.9$, (ii) optimism in Nagelkerke $R^2\le0.05$, (iii) overall risk within $\pm0.05$; $R^2_{\mathrm{CS}}$ derived from the anticipated AUROC~\cite{riley2021c}. Last column: parameters that 29 patients support under (i).}\label{tab:samplesize}
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}cc l c rrr r c@{}}
+\toprule
+AUROC & $R^2_{\mathrm{CS}}$ & Model & Param. & (i) & (ii) & (iii) & $n$ required & Param.\ at $n{=}29$\\
+\midrule
+0.65 & 0.069 & single feature & 1 & 126 & 26 & 381 & 381 & 0.23\\
+ &  & coverage only & 3 & 376 & 76 & 381 & 381 & \\
+ &  & K1+K2 / naive (20 markers) & 47 & 5,886 & 1,190 & 381 & 5,886 & \\
+0.70 & 0.120 & single feature & 1 & 71 & 25 & 381 & 381 & 0.41\\
+ &  & coverage only & 3 & 211 & 74 & 381 & 381 & \\
+ &  & K1+K2 / naive (20 markers) & 47 & 3,299 & 1,157 & 381 & 3,299 & \\
+0.75 & 0.183 & single feature & 1 & 45 & 24 & 381 & 381 & 0.66\\
+ &  & coverage only & 3 & 133 & 72 & 381 & 381 & \\
+ &  & K1+K2 / naive (20 markers) & 47 & 2,072 & 1,114 & 381 & 2,072 & \\
+0.80 & 0.261 & single feature & 1 & 30 & 23 & 381 & 381 & 0.99\\
+ &  & coverage only & 3 & 88 & 68 & 381 & 381 & \\
+ &  & K1+K2 / naive (20 markers) & 47 & 1,374 & 1,060 & 381 & 1,374 & \\
+\bottomrule
+\end{tabular}
+\end{table}

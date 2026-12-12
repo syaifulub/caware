@@ -1,0 +1,21 @@
+\begin{table}[H]
+\caption{Real coverage shift (P5): models trained on all training patients at full depth, held-out patients' RNA cells and TCR observations subsampled to 50\% or 25\% (three seeds), nested LOPO. Right: calibration slope of the plain models relative to full depth, observed and predicted without outcomes (least-squares slope of the K2 logit on the plain logit; Section 2.5).}\label{tab:real_shift}
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+ & \multicolumn{3}{c}{AUROC at 100/50/25\%} & \multicolumn{3}{c}{Slope at 100/50/25\%}\\
+\midrule
+Naive, group-balanced (V3E-like) & 0.764 & 0.761 & 0.761 & 0.68 & 0.66 & 0.61\\
+V3F-like & 0.803 & 0.796 & 0.808 & 0.68 & 0.70 & 0.69\\
+Naive + K2 & 0.788 & 0.776 & 0.795 & 0.78 & 0.81 & 0.83\\
+K1 & 0.788 & 0.792 & 0.784 & 0.71 & 0.68 & 0.60\\
+K1 + K2 (proposed) & 0.798 & 0.793 & 0.812 & 0.78 & 0.78 & 0.80\\
+K1 + K2 + SIMEX & 0.803 & 0.793 & 0.793 & 0.75 & 0.74 & 0.75\\
+\midrule
+Relative slope (plain models) & \multicolumn{3}{c}{observed 50/25\%} & \multicolumn{3}{c}{predicted label-free 50/25\%}\\
+\midrule
+Naive descriptors & \multicolumn{3}{c}{0.98 / 0.89} & \multicolumn{3}{c}{0.93 / 0.74}\\
+K1 descriptors & \multicolumn{3}{c}{0.95 / 0.85} & \multicolumn{3}{c}{0.91 / 0.80}\\
+\bottomrule
+\end{tabular}
+\end{table}

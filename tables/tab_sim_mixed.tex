@@ -1,0 +1,21 @@
+\begin{table}[H]
+\caption{Heterogeneous coverage failure (post hoc scenario): 28.5\% of 400 test patients degraded to 10\% of cells and TCR observations; models trained at full coverage. Mean over training replicates.}\label{tab:sim_mixed}
+\centering\footnotesize
+\begin{tabular}{@{}l l c c c c@{}}
+\toprule
+$n$ & Model & AUROC (all) & Brier (all) & AUROC (degraded) & Brier (degraded)\\
+\midrule
+24 & Naive (V3E-like) & 0.621 & 0.240 & 0.625 & 0.242\\
+24 & V3F-like & 0.622 & 0.240 & 0.629 & 0.237\\
+24 & Naive + K2 & 0.626 & 0.234 & 0.634 & 0.231\\
+24 & K1 & 0.634 & 0.234 & 0.649 & 0.230\\
+24 & K1 + K2 & 0.636 & 0.230 & 0.648 & 0.225\\
+\addlinespace
+96 & Naive (V3E-like) & 0.648 & 0.218 & 0.659 & 0.219\\
+96 & V3F-like & 0.647 & 0.218 & 0.663 & 0.216\\
+96 & Naive + K2 & 0.654 & 0.214 & 0.669 & 0.212\\
+96 & K1 & 0.664 & 0.213 & 0.681 & 0.209\\
+96 & K1 + K2 & 0.666 & 0.211 & 0.681 & 0.207\\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,20 @@
+\begin{table}[H]
+\caption{Amendment v13, V13-1: median ratio of the estimated to the true within-patient sampling variance (40 simulated patients; own depth / 25\% of depth). For blocks, the median over the block's features is shown. Adopted: closed form used in the v13 pipeline (criterion 0.80--1.25 at both depths). Source: \texttt{results\_real/amend\_v13/V13\_1\_variance\_summary.csv}.}\label{tab:v13var}
+\centering\footnotesize
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Descriptor & Closed form & Bootstrap & Adopted\\
+\midrule
+RNA means, all cells (6 genes) & 1.01 / 1.00 & 1.04 / 0.99 & yes\\
+RNA means, CD8 cells (6 genes) & 1.02 / 1.03 & 0.97 / 1.02 & yes\\
+Composition proportions (naive) & 1.00 / 0.99 & 1.03 / 0.99 & yes\\
+Composition CLR (K1) & 0.99 / 0.97 & 1.01 / 0.99 & yes\\
+evenness (naive) & 1.35 / 1.60 & 0.94 / 1.08 & no\\
+Gini-Simpson plug-in (naive) & 1.01 / 1.11 & 1.05 / 1.39 & yes\\
+top-clone fraction (naive) & 1.07 / 1.35 & 0.97 / 1.03 & no\\
+Shannon at $C^\ast$ (K1) & 0.02 / 0.01 & 0.62 / 1.08 & no\\
+Gini-Simpson unbiased (K1) & 0.97 / 1.02 & 1.10 / 1.45 & yes\\
+dominance ($q=3$) (K1) & 0.94 / 0.85 & 1.02 / 1.04 & yes\\
+\bottomrule
+\end{tabular}
+\end{table}

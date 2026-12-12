@@ -1,0 +1,26 @@
+\begin{table}[H]
+\caption{Abbreviations and analysis codes used in the main text and this supplement.}\label{tab:abbr}
+\centering\footnotesize
+\begin{tabularx}{\textwidth}{@{}lX@{}}
+\toprule
+Code & Meaning\\
+\midrule
+K1 & Depth-invariant descriptors (coverage-standardized Shannon entropy, unbiased Gini--Simpson and dominance indices, centred log-ratio composition)\\
+K2 & Measurement-error-aware prediction: within-patient bootstrap variance propagated into the predicted probability (probit approximation)\\
+MC-K2 & Monte Carlo version of K2 for any learner\\
+K3 & Coverage-shift evaluation: models trained at full coverage, applied to subsampled test patients\\
+Naive (V3E-like) & Plug-in descriptors of the previous pipeline; V3F-like: its uncertainty-aware variant\\
+SIMEX & Simulation--extrapolation coefficient correction\\
+P1--P6 & Pre-specified real-data analyses: depth dependence (P1, confirmatory), coverage-only controls (P2), discrimination and calibration (P3), predicted versus observed slope change (P4), coverage shift (P5), biological hypotheses (P6)\\
+H1--H5 & Hypotheses of P6: CD8 share, lymphocyte-to-monocyte ratio, B-cell share, clonality, published two-factor rule\\
+LtR & Long-term responder\\
+LOPO & Leave-one-patient-out validation\\
+AUROC & Area under the receiver operating characteristic curve\\
+MCSE & Monte Carlo standard error\\
+ICI & Integrated calibration index\\
+QC & Quality control\\
+$\rho$ & Per-unit reliability ratio $\tau^2/\sigma^2$ of a feature; $\lambda=n\rho/(1+n\rho)$ its reliability at $n$ units\\
+$\gamma$, $\gamma^\ast$ & Calibration slope and its target\\
+\bottomrule
+\end{tabularx}
+\end{table}

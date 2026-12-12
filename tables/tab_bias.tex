@@ -1,0 +1,21 @@
+\begin{table}[H]
+\caption{Coefficient recovery with K1 descriptors (800 simulated patients; 100 training sets of $n=96$, 50 of $n=300$; fixed penalty $C$). Target: coefficients of the same penalized model fitted on the patients' true features (40,000-cell measurement). Attenuation $=\hat\beta^\top\beta/\|\beta\|^2$ (1 = unbiased in scale); error $=\|\hat\beta-\beta\|/\|\beta\|$. Medians over training sets.}\label{tab:bias}
+\centering\footnotesize
+\begin{tabular}{@{}l c c c c c c@{}}
+\toprule
+ & & & \multicolumn{2}{c}{Attenuation} & \multicolumn{2}{c}{Relative error}\\
+\cmidrule(lr){4-5}\cmidrule(l){6-7}
+Coverage & $n$ & $C$ & Naive & SIMEX & Naive & SIMEX\\
+\midrule
+Own depth & 96 & 0.5 & 0.990 & 1.006 & 0.186 & 0.255\\
+Own depth & 96 & 5 & 0.965 & 1.028 & 0.337 & 0.507\\
+Own depth & 300 & 0.5 & 0.998 & 1.037 & 0.189 & 0.275\\
+Own depth & 300 & 5 & 1.025 & 1.173 & 0.316 & 0.541\\
+\addlinespace
+25\% of depth & 96 & 0.5 & 0.942 & 0.988 & 0.334 & 0.531\\
+25\% of depth & 96 & 5 & 0.878 & 1.019 & 0.522 & 0.906\\
+25\% of depth & 300 & 0.5 & 0.900 & 0.959 & 0.362 & 0.533\\
+25\% of depth & 300 & 5 & 0.893 & 1.293 & 0.493 & 0.989\\
+\bottomrule
+\end{tabular}
+\end{table}

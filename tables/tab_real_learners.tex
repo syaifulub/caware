@@ -1,0 +1,23 @@
+\begin{table}[H]
+\caption{Exploratory learner extension in GSE290722 (amendment v6, fingerprinted before the run; Section S28). Nested LOPO over 29 patients; held-out patients at 100, 50 and 25\% retention (three seeds, means). Pre-specified exploratory endpoint: calibration slope under shift and its ratio to full depth; AUROC differences between learners are not interpreted. n.i., not interpretable (full-depth slope $\le0.1$: no usable discrimination). The logistic rows reproduce the frozen analysis (Table S16).}\label{tab:real_learners}
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llccccccc@{}}
+\toprule
+Learner & Arm & \multicolumn{3}{c}{AUROC 100/50/25\%} & \multicolumn{3}{c}{Slope 100/50/25\%} & Ratio 25\%\\
+\midrule
+Logistic (L2) & naive & 0.764 & 0.761 & 0.761 & 0.68 & 0.66 & 0.61 & 0.89\\
+ & K1 & 0.788 & 0.792 & 0.784 & 0.71 & 0.68 & 0.60 & 0.85\\
+ & K1 + MC-K2 & 0.793 & 0.792 & 0.812 & 0.77 & 0.78 & 0.79 & 1.03\\
+Elastic net & naive & 0.688 & 0.683 & 0.699 & 0.52 & 0.54 & 0.55 & 1.06\\
+ & K1 & 0.740 & 0.716 & 0.705 & 0.44 & 0.42 & 0.37 & 0.84\\
+ & K1 + MC-K2 & 0.721 & 0.704 & 0.683 & 0.48 & 0.49 & 0.48 & 0.99\\
+Random forest & naive & 0.486 & 0.498 & 0.514 & -0.11 & -0.10 & -0.01 & n.i.\\
+ & K1 & 0.476 & 0.484 & 0.510 & -0.17 & -0.16 & -0.04 & n.i.\\
+ & K1 + MC-K2 & 0.481 & 0.487 & 0.513 & -0.10 & -0.10 & 0.00 & n.i.\\
+Gradient boosting & naive & 0.409 & 0.412 & 0.449 & -0.19 & -0.14 & -0.07 & n.i.\\
+ & K1 & 0.317 & 0.341 & 0.389 & -0.31 & -0.27 & -0.20 & n.i.\\
+ & K1 + MC-K2 & 0.356 & 0.369 & 0.399 & -0.31 & -0.27 & -0.20 & n.i.\\
+Logistic (L2) & K1 + K2 (analytic) & 0.798 & 0.793 & 0.812 & 0.78 & 0.78 & 0.80 & 1.02\\
+\bottomrule
+\end{tabular}
+\end{table}

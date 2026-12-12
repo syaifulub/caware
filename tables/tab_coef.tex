@@ -1,0 +1,25 @@
+\begin{table}[H]
+\caption{Fitted K1+K2 model, all 29 development patients (Section S32): the 15 largest of 47 coefficients on the standardized, group-weighted scale (positive = higher probability of long-term response), and the share of 1,000 stratified bootstrap refits (same $C$) with the same sign. Descriptive; coefficients of correlated features are conditional and not causal. Full list: \texttt{results\_real/full/model\_coefficients.csv}.}\label{tab:coef}
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llrcc@{}}
+\toprule
+Feature & Block & Coefficient & Bootstrap 5--95\% & Same sign\\
+\midrule
+RNA (all cells) HAVCR2 & RNA all & -4.15 & -4.15 to -0.80 & 100\%\\
+RNA (CD8 cells) LAG3 & RNA CD8 & -3.88 & -3.66 to -0.55 & 99\%\\
+CLR CD4 & Composition & -3.63 & -3.81 to -0.64 & 98\%\\
+RNA (CD8 cells) TIGIT & RNA CD8 & +3.58 & +0.63 to +4.01 & 99\%\\
+TCR dominance q=3 & TCR & -3.30 & -3.99 to -1.33 & 99\%\\
+RNA (all cells) CD4 & RNA all & +3.29 & -0.79 to +3.97 & 81\%\\
+RNA (all cells) PDCD1 & RNA all & +3.27 & +0.75 to +3.66 & 98\%\\
+CLR CD8 & Composition & +2.98 & +0.67 to +3.76 & 99\%\\
+RNA (CD8 cells) TCF7 & RNA CD8 & +2.63 & -0.04 to +3.52 & 95\%\\
+RNA (all cells) TCF7 & RNA all & +2.37 & +0.57 to +3.21 & 98\%\\
+CLR Mono & Composition & +2.31 & -0.04 to +3.01 & 94\%\\
+RNA (all cells) CD3D & RNA all & +2.28 & +0.90 to +2.99 & 100\%\\
+TCR Gini-Simpson (unbiased) & TCR & +2.24 & +0.44 to +3.57 & 98\%\\
+RNA (all cells) TIGIT & RNA all & +2.17 & +0.60 to +2.98 & 99\%\\
+CLR NK & Composition & -2.05 & -4.02 to -0.46 & 99\%\\
+\bottomrule
+\end{tabular}
+\end{table}

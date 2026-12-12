@@ -1,0 +1,21 @@
+\begin{table}[H]
+\caption{Positioning of this study. ``Coverage'': repertoire or composition descriptors standardized for sampling depth; ``Error in prediction'': each patient's measurement uncertainty enters the predicted probability; ``Shift theory'': closed-form calibration under coverage shift; ``Label-free check'': expected calibration and discrimination on new samples without outcomes.}\label{tab:positioning}
+\centering\footnotesize\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.2cm} >{\raggedright\arraybackslash}p{3.1cm} c c c c@{}}
+\toprule
+Method & Primary aim & Coverage & Error in & Shift & Label-free\\
+ & & & prediction & theory & check\\
+\midrule
+PILOT~\cite{joodaki2024} & patient distances (optimal transport) & -- & -- & -- & --\\
+ProtoCell4P~\cite{xiong2023} & patient classification from cells & -- & -- & -- & --\\
+MOFA+, DIABLO~\cite{argelaguet2020,singh2019} & multi-omics factors/components & -- & -- & -- & --\\
+TRIM~\cite{he2026} & joint RNA--TCR model & -- & -- & -- & --\\
+Coverage-based rarefaction~\cite{chao2012,chao2014} & diversity estimation & yes & -- & -- & --\\
+SIMEX, POI-SIMEX~\cite{cook1994,yang2024poisimex} & coefficient bias & -- & coef.\ only & -- & --\\
+Regression calibration~\cite{carroll2006} & error-prone covariates & -- & yes & -- & --\\
+Model-based concordance~\cite{vanklaveren2016} & case-mix-adjusted $c$ & -- & -- & -- & case-mix\\
+\midrule
+This study & response models from single-cell RNA/TCR & yes & yes & yes & yes\\
+\bottomrule
+\end{tabular}
+\end{table}

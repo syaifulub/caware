@@ -1,0 +1,15 @@
+\begin{table}[H]
+\caption{v25 (post hoc): computational cost on the session machine (2 CPU cores, x86-64, Python 3.13.18; single process, wall-clock time). Features and variances for the 29 development patients (median 3,991 cells and 2,268 TCR observations), $B=64$ bootstrap resamples; prediction for all 29 patients with 40 Monte Carlo draws for MC-K2; QC tool: training on the development cohort, three new samples (GSE273170), five subsampling fractions, three seeds.}\label{tab:runtime}
+\centering\footnotesize
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Step & Median & Maximum or total\\
+\midrule
+Naive descriptors + bootstrap variances (s per patient) & 0.08 & max 0.25\\
+K1 descriptors + K2 variances (s per patient) & 0.16 & max 0.56; total 6.2\\
+Logistic prediction, plain / MC-K2 (ms per patient) & 0.004 / 0.050 & \\
+Gradient boosting, plain / MC-K2 (ms per patient) & 0.028 / 0.109 & \\
+QC report, three new samples (s) & & total 12.5\\
+\bottomrule
+\end{tabular}
+\end{table}

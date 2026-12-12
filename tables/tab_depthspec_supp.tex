@@ -1,0 +1,27 @@
+\begin{table}[H]
+\caption{Depth specification (tabulated version of main-text Fig.~4). (A) Cells (or TCR observations) a new sample needs for a model trained with $n_0$ per sample to keep calibration slope $\ge\gamma^\ast$ (Corollary~3; per-unit reliability ratio $\rho=\tau^2/\sigma^2$, $b=1$; entries $\gamma^\ast=0.9$\,/\,$0.8$). (B) Scenario B: median calibration slope of each deployed model at retained fraction $f$, AUROC change at $f=0.1$, and the lowest tested depth meeting slope $\ge0.9$ and AUROC loss $\le0.02$ at that and all higher depths, as median cells\,/\,TCRs per test sample (full depth 3,245\,/\,1,499). $\le$: met at the lowest depth tested.}\label{tab:depthspec_supp}
+\centering\footnotesize\setlength{\tabcolsep}{3.5pt}
+\begin{tabularx}{\textwidth}{@{}l*{3}{>{\centering\arraybackslash}X}@{}}
+\toprule
+\multicolumn{4}{@{}l}{(A) Corollary 3: units needed, $\gamma^\ast=0.9$\,/\,$0.8$}\\
+$\rho$ per unit & $n_0=500$ & $n_0=1{,}000$ & $n_0=4{,}000$\\
+\midrule
+0.001 & 432\,/\,369 & 830\,/\,684 & 2,693\,/\,1,911\\
+0.003 & 399\,/\,319 & 718\,/\,531 & 1,794\,/\,1,061\\
+0.01 & 317\,/\,217 & 489\,/\,298 & 827\,/\,415\\
+0.03 & 199\,/\,114 & 256\,/\,133 & 326\,/\,152\\
+\bottomrule
+\end{tabularx}
+\par\medskip
+\begin{tabularx}{\textwidth}{@{}l*{5}{>{\centering\arraybackslash}X}@{}}
+\toprule
+\multicolumn{6}{@{}l}{(B) Simulated deployment (scenario B, trained at full depth; entries $n=24$\,/\,$96$)}\\
+Model & slope $f{=}0.5$ & $f{=}0.25$ & $f{=}0.1$ & $\Delta$AUROC $f{=}0.1$ & Cells\,/\,TCRs needed\\
+\midrule
+Naive & 0.901\,/\,0.945 & 0.851\,/\,0.896 & 0.613\,/\,0.721 & $-0.030$\,/\,$-0.033$ & 1,622\,/\,750\\
+Naive+K2 & 0.978\,/\,1.019 & 0.993\,/\,1.051 & 1.103\,/\,1.122 & $-0.008$\,/\,$-0.014$ & $\le$324\,/\,150\\
+K1 & 0.922\,/\,0.993 & 0.908\,/\,0.954 & 0.882\,/\,0.876 & $-0.011$\,/\,$-0.014$ & 811\,/\,375\\
+K1+K2 & 0.990\,/\,1.054 & 1.008\,/\,1.072 & 1.106\,/\,1.094 & $-0.010$\,/\,$-0.014$ & $\le$324\,/\,150\\
+\bottomrule
+\end{tabularx}
+\end{table}

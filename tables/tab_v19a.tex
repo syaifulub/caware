@@ -1,0 +1,21 @@
+\begin{table}[H]
+\caption{Amendment v19, Part A: correlated within-patient errors and Proposition~2 (development cohort, conventional K1 model, LOPO; medians over folds). Error covariance from 20 subsamples per patient at the stated fraction, corrected to full depth. $r_V=\beta^\top\bar V\beta/\beta^\top\operatorname{diag}(\bar V)\beta$. Predicted relative slopes: diagonal closed-form variances (amendment v17, S47), diagonal of the measured covariance, full measured covariance; observed values from S47. Source: \texttt{V19\_A\_summary.csv}.}\label{tab:v19a}
+\centering\footnotesize
+\begin{tabular}{@{}llcccccc@{}}
+\toprule
+Covariance from & $f$ & $r_V$ & Median $|r|$ & Diagonal (v17) & Measured diagonal & Full & Observed\\
+\midrule
+25\% (primary) & 50\% & 1.32 & 0.06 & 0.97 & 0.97 & 0.97 & 0.93\\
+ & 25\% & 1.32 & 0.06 & 0.92 & 0.93 & 0.92 & 0.91\\
+ & 10\% & 1.32 & 0.06 & 0.81 & 0.82 & 0.79 & 0.77\\
+\addlinespace
+50\% & 50\% & 1.30 & 0.06 & 0.97 & 0.97 & 0.96 & 0.93\\
+ & 25\% & 1.30 & 0.06 & 0.92 & 0.91 & 0.90 & 0.91\\
+ & 10\% & 1.30 & 0.06 & 0.81 & 0.79 & 0.75 & 0.77\\
+\addlinespace
+10\% & 50\% & 1.38 & 0.06 & 0.97 & 0.98 & 0.97 & 0.93\\
+ & 25\% & 1.38 & 0.06 & 0.92 & 0.94 & 0.92 & 0.91\\
+ & 10\% & 1.38 & 0.06 & 0.81 & 0.84 & 0.81 & 0.77\\
+\bottomrule
+\end{tabular}
+\end{table}

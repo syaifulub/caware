@@ -1,0 +1,21 @@
+\begin{table}[H]
+\caption{Amendment v16, V16-1: measurement model on real samples, independent replication (GSE267097, no TCR) and all 32 development samples (outcome-free). Columns as Table~\ref{tab:v14a2}. Source: \texttt{V16\_1\_*\_summary.csv}.}\label{tab:v16a}
+\centering\footnotesize
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Feature block & $n$ & Slope & Drift 25\% / 10\% & Ratio 25\% / 10\%\\
+\midrule
+\multicolumn{5}{@{}l}{\textit{GSE267097}}\\
+RNA all cells & 40 & $-$1.02 ($-$1.16--$-$0.86) & 0.022 / 0.041 & 0.96 / 0.99\\
+RNA CD8 cells & 40 & $-$1.01 ($-$1.17--$-$0.86) & 0.052 / 0.088 & 0.98 / 1.00\\
+CLR composition & 40 & $-$1.03 ($-$1.17--$-$0.85) & 0.027 / 0.052 & 0.96 / 0.98\\
+\multicolumn{5}{@{}l}{\textit{GSE290722, all 32 samples}}\\
+RNA all cells & 32 & $-$0.98 ($-$1.13--$-$0.84) & 0.012 / 0.018 & 0.99 / 0.96\\
+RNA CD8 cells & 32 & $-$1.00 ($-$1.13--$-$0.85) & 0.022 / 0.040 & 0.98 / 0.95\\
+CLR composition & 32 & $-$0.98 ($-$1.11--$-$0.78) & 0.012 / 0.021 & 0.99 / 0.94\\
+Gini-Simpson (unbiased) & 32 & $-$1.13 ($-$1.39--$-$0.98) & 0.002 / 0.009 & 1.09 / 1.26\\
+dominance ($q=3$) & 32 & $-$0.99 ($-$1.16--$-$0.86) & 0.008 / 0.018 & 1.06 / 1.10\\
+Shannon at $C^\ast$ & 32 & $-$0.98 ($-$1.27--0.13) & 0.021 / 0.044 & 0.72 / 0.67\\
+\bottomrule
+\end{tabular}
+\end{table}

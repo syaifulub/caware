@@ -1,0 +1,26 @@
+\begin{table}[H]
+\caption{Post hoc analyses of amendment v10 (Section S35). (A) Replication of the confirmatory measurement test P1 (frozen procedure: 25\% TCR retention, seed 120, plug-in versus unbiased Gini--Simpson, one-sided Wilcoxon). (B) Annotation sensitivity of the RNA sub-model in GSE267097: development cells annotated as deposited (v9 primary) or by the same marker rule as the external cohort, and an annotation-free sub-model (20 all-cell gene means).}\label{tab:v10}
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+\multicolumn{5}{@{}l}{\textit{(A) P1: median absolute standardized change (SD)}}\\
+Cohort & $n$ & Plug-in & Unbiased (K1) & One-sided $p$ (seed median)\\
+\midrule
+GSE290722 (development) & 29 & 0.057 & 0.026 & 0.066 (0.005)\\
+GSE273170 (replication) & 10 & 0.125 & 0.055 & 0.053 (0.014)\\
+Combined (weighted Stouffer) & 39 & & & 0.017\\
+\midrule
+\multicolumn{5}{@{}l}{\textit{(B) GSE267097, 40 patients: development LOPO AUROC; external AUROC (95\% CI), slope}}\\
+Sub-model & Development & External AUROC & Slope & CITL\\
+\midrule
+naive, deposited annotation & 0.649 & 0.645 (0.46--0.81) & 0.46 & -0.19\\
+K1, deposited annotation & 0.606 & 0.623 (0.45--0.79) & 0.47 & -0.33\\
+K1+K2, deposited annotation & 0.591 & 0.585 (0.41--0.76) & 0.63 & +0.01\\
+naive, common marker rule & 0.548 & 0.640 (0.46--0.82) & 0.64 & -0.04\\
+K1, common marker rule & 0.567 & 0.620 (0.45--0.79) & 0.65 & -0.12\\
+K1+K2, common marker rule & 0.543 & 0.600 (0.41--0.77) & 0.73 & +0.11\\
+annotation-free, plain & 0.620 & 0.682 (0.51--0.85) & 1.11 & +0.18\\
+annotation-free, K2 & 0.615 & 0.667 (0.49--0.84) & 1.24 & +0.22\\
+\bottomrule
+\end{tabular}
+\end{table}

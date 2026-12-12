@@ -1,0 +1,16 @@
+\begin{table}[H]
+\caption{Amendment v14, A2 (outcome-free, development cohort, 29 patients): measurement model on real samples. Slope: median (IQR) over patients of the slope of $\log\{\mathrm{Var}_f/(1-f)\}$ on $\log(fn)$ over $f=0.75,0.5,0.25,0.1$ (classical model: $-1$). Drift: median $|$mean$_f-$full-depth value$|$ in between-patient SD at 25\% / 10\%. Ratio: median observed subsample variance over the closed-form prediction $v(1-f)/f$ at 25\% / 10\% (entropy: assemblage-bootstrap $v$). Source: \texttt{V14\_A2\_summary.csv}.}\label{tab:v14a2}
+\centering\footnotesize
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Feature block & Slope & Drift & Ratio\\
+\midrule
+RNA all cells & $-$0.99 ($-$1.15--$-$0.86) & 0.011 / 0.017 & 0.97 / 0.96\\
+RNA CD8 cells & $-$1.00 ($-$1.17--$-$0.85) & 0.022 / 0.038 & 0.99 / 0.99\\
+CLR composition & $-$1.01 ($-$1.14--$-$0.85) & 0.013 / 0.020 & 0.92 / 0.99\\
+Gini-Simpson (unbiased) & $-$1.10 ($-$1.27--$-$0.88) & 0.004 / 0.007 & 1.20 / 0.99\\
+dominance ($q=3$) & $-$1.00 ($-$1.12--$-$0.80) & 0.007 / 0.017 & 0.95 / 0.88\\
+Shannon at $C^\ast$ & $-$0.95 ($-$1.17--0.66) & 0.035 / 0.051 & 0.60 / 0.62\\
+\bottomrule
+\end{tabular}
+\end{table}
