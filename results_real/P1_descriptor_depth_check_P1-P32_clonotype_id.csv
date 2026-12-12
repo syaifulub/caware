@@ -1,0 +1,19 @@
+descriptor,metric,fraction,value,p
+evenness (plug-in),spearman_logTCR,1.0,-0.45637829912023453,0.008653623563026984
+Gini-Simpson (plug-in),spearman_logTCR,1.0,0.1975806451612903,0.2783884719537152
+top-clone fraction (plug-in),spearman_logTCR,1.0,0.15835777126099704,0.386683643989863
+Shannon at C* (K1),spearman_logTCR,1.0,-0.1917858581460426,0.2930100160154879
+Gini-Simpson unbiased (K1),spearman_logTCR,1.0,-0.3288123167155425,0.06613448555013048
+dominance q=3 (K1),spearman_logTCR,1.0,0.38210490284546156,0.03091530933498027
+evenness (plug-in),drift_SD,0.25,0.26443263724066846,
+Gini-Simpson (plug-in),drift_SD,0.25,-0.27281183256304165,
+top-clone fraction (plug-in),drift_SD,0.25,0.14009653920265547,
+Shannon at C* (K1),drift_SD,0.25,-0.0003312413327552443,
+Gini-Simpson unbiased (K1),drift_SD,0.25,-0.0025850201504311185,
+dominance q=3 (K1),drift_SD,0.25,-0.011000203011417235,
+evenness (plug-in),drift_SD,0.1,0.4385544850072267,
+Gini-Simpson (plug-in),drift_SD,0.1,-0.5081153357653364,
+top-clone fraction (plug-in),drift_SD,0.1,0.24495661380382444,
+Shannon at C* (K1),drift_SD,0.1,-0.10632659684160536,
+Gini-Simpson unbiased (K1),drift_SD,0.1,0.015884202251706146,
+dominance q=3 (K1),drift_SD,0.1,-0.0438590947503136,

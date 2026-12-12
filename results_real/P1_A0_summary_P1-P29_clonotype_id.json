@@ -1,0 +1,11 @@
+{
+  "patients": 29,
+  "C_star": 0.04736758250791884,
+  "A0": {
+    "n": 29,
+    "median_change_plugin": 0.04031369454087006,
+    "median_change_K1": 0.01393522493705996,
+    "wilcoxon_p_one_sided": 0.0013795625418424606,
+    "P1_confirmed": true
+  }
+}

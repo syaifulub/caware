@@ -1,0 +1,129 @@
+{
+  "C_star": 0.04736758250791884,
+  "variance_check": [
+    {
+      "descriptor": "Gini-Simpson (plug-in)",
+      "depth": "25%",
+      "median_ratio": 1.1562830819613013,
+      "q25": 1.0364015220091591,
+      "q75": 2.7098427341480766,
+      "patients": 27
+    },
+    {
+      "descriptor": "Gini-Simpson (plug-in)",
+      "depth": "own depth",
+      "median_ratio": 1.128057415825251,
+      "q25": 1.0099092021338885,
+      "q75": 1.3328545252214117,
+      "patients": 27
+    },
+    {
+      "descriptor": "Gini-Simpson unbiased (K1)",
+      "depth": "25%",
+      "median_ratio": 1.0916482441920992,
+      "q25": 1.0426550774407497,
+      "q75": 2.828756623449694,
+      "patients": 27
+    },
+    {
+      "descriptor": "Gini-Simpson unbiased (K1)",
+      "depth": "own depth",
+      "median_ratio": 1.110382222436462,
+      "q25": 0.9566697544419118,
+      "q75": 1.351547125078186,
+      "patients": 27
+    },
+    {
+      "descriptor": "Shannon at C* (K1)",
+      "depth": "25%",
+      "median_ratio": 0.9268103638490355,
+      "q25": 0.6682557358358636,
+      "q75": 1.1719517223688445,
+      "patients": 24
+    },
+    {
+      "descriptor": "Shannon at C* (K1)",
+      "depth": "own depth",
+      "median_ratio": 0.9301739108628835,
+      "q25": 0.693868932355434,
+      "q75": 1.1590282283354572,
+      "patients": 24
+    },
+    {
+      "descriptor": "dominance q=3 (K1)",
+      "depth": "25%",
+      "median_ratio": 1.0359891807027413,
+      "q25": 0.964887627046139,
+      "q75": 1.19467291534134,
+      "patients": 27
+    },
+    {
+      "descriptor": "dominance q=3 (K1)",
+      "depth": "own depth",
+      "median_ratio": 0.9986254827652455,
+      "q25": 0.9197039524055738,
+      "q75": 1.1685258174179098,
+      "patients": 27
+    },
+    {
+      "descriptor": "evenness (plug-in)",
+      "depth": "25%",
+      "median_ratio": 1.0416184966950337,
+      "q25": 0.9207273543744203,
+      "q75": 2.0206369765284062,
+      "patients": 27
+    },
+    {
+      "descriptor": "evenness (plug-in)",
+      "depth": "own depth",
+      "median_ratio": 1.0599556717531526,
+      "q25": 0.9732409618798025,
+      "q75": 1.481429264622163,
+      "patients": 27
+    },
+    {
+      "descriptor": "top-clone fraction (plug-in)",
+      "depth": "25%",
+      "median_ratio": 1.1962837708056417,
+      "q25": 1.0264927728337598,
+      "q75": 1.363781407590024,
+      "patients": 27
+    },
+    {
+      "descriptor": "top-clone fraction (plug-in)",
+      "depth": "own depth",
+      "median_ratio": 1.0830014025710277,
+      "q25": 0.9559606472623674,
+      "q75": 1.1533318099056094,
+      "patients": 27
+    }
+  ],
+  "LOPO_CI95": {
+    "Plug-in TCR (plain)": [
+      0.3942307692307693,
+      0.8221153846153846
+    ],
+    "K1 TCR (plain)": [
+      0.0,
+      0.0
+    ],
+    "K1+K2 TCR": [
+      0.0,
+      0.0
+    ]
+  },
+  "RSKF": {
+    "Plug-in TCR (plain)": [
+      0.651923076923077,
+      0.06045852287449372
+    ],
+    "K1 TCR (plain)": [
+      0.4887019230769232,
+      0.08720728458372876
+    ],
+    "K1+K2 TCR": [
+      0.4935096153846154,
+      0.08627463791398576
+    ]
+  }
+}

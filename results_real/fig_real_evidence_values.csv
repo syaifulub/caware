@@ -1,0 +1,10 @@
+label,cohort,AUROC,lo,hi
+"Full model, naive",dev,0.764,0.56,0.92
+"Full model, K1+K2",dev,0.798,0.6,0.96
+Coverage only (TCR/RNA cell),dev,0.63,0.41,0.82
+"No-TCR sub-model, naive",dev,0.6490384615384615,0.4421875,0.8653846153846154
+"No-TCR sub-model, K1+K2",dev,0.5913461538461539,0.3894230769230769,0.8269230769230769
+Annotation-free sub-model,dev,0.6201923076923077,0.4037259615384616,0.8461538461538461
+"No-TCR sub-model, naive",ext,0.645,0.4599374999999999,0.815
+"No-TCR sub-model, K1+K2",ext,0.585,0.405,0.76
+Annotation-free sub-model,ext,0.6825,0.5075000000000001,0.8524999999999999
