@@ -1,0 +1,15 @@
+{
+  "C_star": 0.04736758250791884,
+  "n_new_samples": 3,
+  "gamma_star": 0.9,
+  "auc_loss": 0.02,
+  "naive_min_fraction": 0.75,
+  "naive_median_cells": 1883.0,
+  "naive_median_TCR": 293.0,
+  "K1K2_min_fraction": 0.75,
+  "K1K2_median_cells": 1883.0,
+  "K1K2_median_TCR": 293.0,
+  "naive_expected_slope_full_depth": 0.7704180419133118,
+  "naive_gate_pass": false,
+  "samples_below_C_star": 0
+}
