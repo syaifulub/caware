@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Scratch output (not part of the archived results)
+notebook_outputs/
+logs/
+qc_report/
+mock_inputs/
+results_external/
+results_amend_v5/
+
+# Raw or large input data (public on GEO/Zenodo; not redistributed)
+data/
+raw/
+*_RAW/
+*.tar
+*.RDS
+*.rds
+gse*_cells.csv.gz
+gse*_tcr.csv.gz
+ext_inputs/
+ext9/

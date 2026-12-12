@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article and this repository."
+title: "caware: coverage-aware prediction of CAR-T response from single-cell RNA and TCR profiles"
+authors:
+  - family-names: Anam
+    given-names: Syaiful
+    affiliation: "Department of Mathematics, Faculty of Science, Technology, and Mathematics, Universitas Brawijaya, Malang, Indonesia"
+    email: syaiful@ub.ac.id
+  - family-names: Rosadi
+    given-names: Imam
+    affiliation: "Department of Biology, Faculty of Mathematics and Natural Sciences, Universitas Mulawarman, Samarinda, Indonesia"
+    email: imamrosadi@unmul.ac.id
+  - family-names: Zarkasi
+    given-names: Ahmad
+    affiliation: "Department of Physics, Faculty of Mathematics and Natural Sciences, Universitas Mulawarman, Samarinda, Indonesia"
+    email: ahmad.zarkasi@fmipa.unmul.ac.id
+  - family-names: Zamri
+    given-names: Nur Ezlin
+    affiliation: "Department of Mathematics and Statistics, Faculty of Science, Universiti Putra Malaysia, Serdang, Selangor, Malaysia"
+    email: ezlinzamri@upm.edu.my
+version: "1.0.0"
+date-released: "2026-12-01"
+license: MIT
+repository-code: "https://github.com/syaifulub/caware"
+keywords: [CAR-T, single-cell RNA-seq, TCR repertoire, measurement error, sequencing depth, quality control]
