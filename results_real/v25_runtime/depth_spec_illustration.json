@@ -1,0 +1,11 @@
+{
+  "dev_median_cells": 3991.0,
+  "dev_median_tcrs": 2268.0,
+  "dev_n": 29,
+  "ext_n": 40,
+  "ext_median_cells": 1978.5,
+  "dev_short_naive_50pct": 9,
+  "ext_short_naive_50pct": 20,
+  "dev_short_k1k2_10pct": 5,
+  "ext_short_k1k2_10pct": 1
+}

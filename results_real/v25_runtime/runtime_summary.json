@@ -1,0 +1,35 @@
+{
+  "machine": {
+    "cpu": "x86_64",
+    "cores": 2,
+    "python": "3.13.18"
+  },
+  "patients": 29,
+  "median_cells": 3991.0,
+  "median_tcrs": 2268.0,
+  "naive_features_s": {
+    "median": 0.07970741500000145,
+    "max": 0.250686812000005
+  },
+  "k1k2_features_s": {
+    "median": 0.15627873800000458,
+    "max": 0.5606094810000002,
+    "total": 6.1526272340000006
+  },
+  "prediction": {
+    "logistic": {
+      "plain_ms_per_patient": 0.004426689655141327,
+      "mck2_ms_per_patient": 0.050068137930981624
+    },
+    "gbm": {
+      "plain_ms_per_patient": 0.02807572413794215,
+      "mck2_ms_per_patient": 0.1094759310343671
+    }
+  },
+  "qc_tool": {
+    "returncode": 0,
+    "wall_s": 12.459420619999996,
+    "new_samples": 3,
+    "dev_patients": 29
+  }
+}
