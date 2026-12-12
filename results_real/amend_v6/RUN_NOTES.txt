@@ -1,0 +1,8 @@
+Run history for amendment v6 (exploratory learner extension)
+- AMENDMENT_v6.md written and fingerprinted (amendment_v6_fingerprint.txt) before any run below.
+- First launch was stopped after 10 of 29 LOPO folds, before any output file or metric was written, because it pointed
+  to a labels file with the same labels in a different row order (results_real/labels_P1_P29.csv) rather than the
+  file used by the frozen analysis (gse290722_labels.csv). The subsampling seeds depend on patient order, so the
+  frozen input was used to keep the coverage-shift draws identical to P5.
+- Second launch (the reported run): run.log, learners_*.csv. The logistic naive, K1 and analytic-K2 rows reproduce
+  results_real/full/main_metrics.csv and coverage_shift_metrics.csv exactly.

@@ -1,0 +1,69 @@
+patient 1/29 (10s)
+patient 2/29 (11s)
+patient 3/29 (13s)
+patient 4/29 (20s)
+patient 5/29 (21s)
+patient 6/29 (23s)
+patient 7/29 (25s)
+patient 8/29 (28s)
+patient 9/29 (29s)
+patient 10/29 (31s)
+patient 11/29 (34s)
+patient 12/29 (35s)
+patient 13/29 (37s)
+patient 14/29 (38s)
+patient 15/29 (40s)
+patient 16/29 (41s)
+patient 17/29 (44s)
+patient 18/29 (45s)
+patient 19/29 (47s)
+patient 20/29 (48s)
+patient 21/29 (50s)
+patient 22/29 (52s)
+patient 23/29 (54s)
+patient 24/29 (55s)
+patient 25/29 (56s)
+patient 26/29 (58s)
+patient 27/29 (60s)
+patient 28/29 (62s)
+patient 29/29 (69s)
+     learner            arm  retained  AUROC  Brier  cal_slope  slope_ratio
+0       enet        k1-MCK2      0.25  0.683  0.227      0.475        0.995
+1       enet        k1-MCK2      0.50  0.704  0.220      0.486        1.017
+2       enet        k1-MCK2      1.00  0.721  0.214      0.478        1.000
+3       enet       k1-plain      0.25  0.705  0.231      0.370        0.844
+4       enet       k1-plain      0.50  0.716  0.223      0.418        0.955
+5       enet       k1-plain      1.00  0.740  0.214      0.438        1.000
+6       enet    naive-plain      0.25  0.699  0.222      0.553        1.056
+7       enet    naive-plain      0.50  0.683  0.227      0.538        1.028
+8       enet    naive-plain      1.00  0.688  0.228      0.523        1.000
+9        gbm        k1-MCK2      0.25  0.399  0.437     -0.197        0.633
+10       gbm        k1-MCK2      0.50  0.369  0.458     -0.275        0.882
+11       gbm        k1-MCK2      1.00  0.356  0.474     -0.311        1.000
+12       gbm       k1-plain      0.25  0.389  0.485     -0.198        0.637
+13       gbm       k1-plain      0.50  0.341  0.481     -0.266        0.855
+14       gbm       k1-plain      1.00  0.317  0.494     -0.311        1.000
+15       gbm    naive-plain      0.25  0.449  0.443     -0.073        0.378
+16       gbm    naive-plain      0.50  0.412  0.437     -0.141        0.728
+17       gbm    naive-plain      1.00  0.409  0.453     -0.193        1.000
+18  logistic  k1-K2analytic      0.25  0.812  0.184      0.796        1.024
+19  logistic  k1-K2analytic      0.50  0.793  0.179      0.776        0.999
+20  logistic  k1-K2analytic      1.00  0.798  0.172      0.777        1.000
+21  logistic        k1-MCK2      0.25  0.812  0.182      0.793        1.027
+22  logistic        k1-MCK2      0.50  0.792  0.177      0.775        1.004
+23  logistic        k1-MCK2      1.00  0.793  0.171      0.772        1.000
+24  logistic       k1-plain      0.25  0.784  0.201      0.602        0.845
+25  logistic       k1-plain      0.50  0.792  0.186      0.679        0.953
+26  logistic       k1-plain      1.00  0.788  0.177      0.712        1.000
+27  logistic    naive-plain      0.25  0.761  0.207      0.607        0.894
+28  logistic    naive-plain      0.50  0.761  0.201      0.663        0.977
+29  logistic    naive-plain      1.00  0.764  0.198      0.679        1.000
+30        rf        k1-MCK2      0.25  0.513  0.271      0.001       -0.010
+31        rf        k1-MCK2      0.50  0.487  0.275     -0.096        0.923
+32        rf        k1-MCK2      1.00  0.481  0.277     -0.104        1.000
+33        rf       k1-plain      0.25  0.510  0.276     -0.039        0.235
+34        rf       k1-plain      0.50  0.484  0.279     -0.160        0.951
+35        rf       k1-plain      1.00  0.476  0.280     -0.168        1.000
+36        rf    naive-plain      0.25  0.514  0.276     -0.007        0.058
+37        rf    naive-plain      0.50  0.498  0.278     -0.102        0.887
+38        rf    naive-plain      1.00  0.486  0.280     -0.114        1.000
