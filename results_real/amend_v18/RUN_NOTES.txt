@@ -1,0 +1,13 @@
+Amendment v18 run notes (post hoc; plan fingerprinted before run_v18.py was written)
+1. Part A and Part B each ran once, in separate processes (logs run_v18_a.log, run_v18_b.log).
+2. Part A rule: K1 median |prop2 - observed| 0.0301 <= current 0.0310, so prop2_depth_curve becomes the recommended
+   slope curve; the improvement is immaterial (0.001). closed_form_depth_curve stays for AUROC and as an option.
+3. Part A real data: with the model fitted on all 29 patients, the Proposition-2 curve (0.91/0.80/0.61) was close to the
+   current curve (0.92/0.82/0.63), both far below the v17 fold-wise prediction (0.97/0.92/0.81). This contradicts the
+   S47 (v17) sentence that placed the conservativeness in the tool's construction; S47 is corrected.
+4. Unplanned diagnostic (run after seeing note 3; run_v18_diag.py, V18_diag_penalty.json): the all-29 model
+   chose C = 50 (sum of squared coefficients 175), whereas 25 of 29 LOPO folds chose C = 5 (median sum 30); larger
+   coefficients on less reliable features give larger predicted losses. Recorded here and in S48.
+5. Part B: naive empirical relative slopes (0.75/0.67/0.66) missed the observed (0.98/0.98/0.90) by more than 0.10, so
+   by the pre-specified rule the decomposition does not explain the naive gap. K1 control: within 0.10 at 50 and 25%,
+   not at 10% (0.91 vs 0.77).

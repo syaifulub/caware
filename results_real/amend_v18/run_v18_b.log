@@ -1,0 +1,36 @@
+patient 0
+patient 1
+patient 2
+patient 3
+patient 4
+patient 5
+patient 6
+patient 7
+patient 8
+patient 9
+patient 10
+patient 11
+patient 12
+patient 13
+patient 14
+patient 15
+patient 16
+patient 17
+patient 18
+patient 19
+patient 20
+patient 21
+patient 22
+patient 23
+patient 24
+patient 25
+patient 26
+patient 27
+patient 28
+         model  fraction  theory_noise_var  empirical_noise_var  noise_ratio_emp_over_theory  drift_mean  drift_sd  compression_c  var_eta1  empirical_rel_slope  prop2_v17  observed_v17  emp_within_0.10_of_obs
+0  naive/plain      0.50             0.179                0.069                        0.384      -0.253     1.489          1.293    15.884                0.748      0.941         0.985                   False
+1  naive/plain      0.25             0.537                0.207                        0.385      -0.410     2.119          1.419    15.884                0.665      0.847         0.984                   False
+2  naive/plain      0.10             1.610                0.577                        0.358      -0.541     2.139          1.429    15.884                0.655      0.664         0.903                   False
+3     k1/plain      0.50             0.111                0.145                        1.310       0.017     0.070          1.003     7.975                0.979      0.971         0.927                    True
+4     k1/plain      0.25             0.333                0.362                        1.086       0.021     0.112          0.999     7.975                0.957      0.921         0.913                    True
+5     k1/plain      0.10             0.999                1.020                        1.021       0.095     0.250          0.963     7.975                0.908      0.805         0.767                   False
