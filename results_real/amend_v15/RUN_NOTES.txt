@@ -1,0 +1,8 @@
+Amendment v15 run notes
+1. Plan fingerprinted before run_v15.py was written; only TRB counts per patient were looked at before.
+2. run_v15.py ran as planned (m* = 103 TRB observations; P12 and P13 below m* keep plug-in values).
+3. Deviation found on reading the output: the pre-specified within-patient variance of the standardized feature
+   rarefied each bootstrap resample once, whereas the feature averages 20 rarefactions, so the variance included
+   rarefaction noise and exceeded the between-patient variance (tau^2 < 0). run_v15_sens.py (written after this was
+   seen) repeats the variance with 20 rarefactions per resample and the single-feature LOPO with that variance.
+   Both versions are reported; the corrected one is used in the text, labelled as a correction.
