@@ -1,0 +1,31 @@
+{
+  "n_patients": 29,
+  "n_LtR": 13,
+  "genes": [
+    "CD3D",
+    "CD3E",
+    "CD4",
+    "CD8A",
+    "NKG7",
+    "GNLY",
+    "MS4A1",
+    "GZMB",
+    "PRF1",
+    "IFNG",
+    "PDCD1",
+    "LAG3",
+    "TIGIT",
+    "HAVCR2",
+    "TOX",
+    "TCF7",
+    "IL7R",
+    "CCR7",
+    "CXCR3",
+    "CXCR4"
+  ],
+  "missing_labeled": [],
+  "cstar_mode": "fold",
+  "cstar_global": 0.04736758250791884,
+  "n_boot": 64,
+  "runtime_s": 661.9309396743774
+}
