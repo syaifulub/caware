@@ -1,0 +1,14 @@
+Amendment v19 run notes (plan fingerprinted before run_v19.py was written)
+1. First launch: Part B stopped at its first calibration call (statsmodels is not installed here) before writing any
+   output; Part A did not start (the launch line's import check failed). Fix: the calibration slope and
+   calibration-in-the-large now use the project's own functions (caware.evaluation.calibration_slope,
+   run_sim_clinical.citl), as in V12/V16. Both parts were then run once, in separate processes.
+2. Deviation (Part A): raw subsample vectors were computed once per patient with the all-patient C* rather than each
+   fold's C*; only the coverage-standardized entropy depends on C*, and fold C* values differ only in the 5th
+   percentile of 28 versus 29 patients. Each fold's own preprocessing was applied, as planned.
+3. Additional descriptive column (Part A): pred_diag_empirical, the same formula with the diagonal of the empirical
+   error covariance, to separate the effect of correlation from that of the variance estimates.
+4. Part B reference reproduces the stored v9 external metrics (naive 0.645, k1/plain 0.622; k1/k2 0.592 versus 0.585,
+   closed-form instead of bootstrap variances). The inner-CV penalty of the no-TCR sub-models was C = 0.5.
+5. Verdicts by the pre-specified rules: Part A "adequate"; Part B "not robust" (external AUROC changed by more than
+   0.05 at C = 5 and C = 50; the ordering naive > K1+K2 was unchanged under every penalty).
