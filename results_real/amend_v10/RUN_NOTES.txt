@@ -1,0 +1,4 @@
+Run history for amendment v10
+- AMENDMENT_v10.md written and fingerprinted before any run.
+- run_v10.py (V10-1, V10-3): single run (run_v10_13.log).
+- run_external_v9.py with marker-annotated development cells (V10-2): single run (v10_2/).
