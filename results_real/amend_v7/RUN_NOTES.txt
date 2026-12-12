@@ -1,0 +1,9 @@
+Run history for amendment v7 (GSE273170)
+- Before the amendment: the archive was listed, and for the five baseline samples the RNA cell count (header fields)
+  and the number of productive TRB contigs were counted. Nothing else was computed.
+- AMENDMENT_v7.md written and fingerprinted.
+- make_external_inputs.py -> ext_cells.csv.gz, ext_tcr.csv.gz, ext_annotation_check.csv (copied here).
+- run_external_v7.py (E1, E3) -> run_E1E3.log, E1_*.csv, E3_*.csv, E_info.json; single run.
+- run_qc.py on the 3 samples with TCR (E2) -> E2_qc/, run_E2.log; single run.
+- Not reported (outside the amendment): a post hoc look at standardized feature values of the 3 samples, done while
+  checking the extreme E2 probability; it is not part of the manuscript.

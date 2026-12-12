@@ -1,0 +1,43 @@
+  patient  rna_cells  T_cells  TCR_cells  TCR_per_RNA_cell  TCR_per_T_cell  coverage below_C_star  rna_cells_dev_pct  T_cells_dev_pct  TCR_cells_dev_pct  TCR_per_RNA_cell_dev_pct  TCR_per_T_cell_dev_pct  coverage_dev_pct
+0  CAR122       2942      438          0               NaN             NaN       NaN         None             27.586           17.241              0.000                       NaN                     NaN               NaN
+1  CAR147       2511      296        127             0.051           0.429     0.323        False             24.138           13.793              6.897                     3.448                   3.448            48.276
+2  CAR142       4483     1553          0               NaN             NaN       NaN         None             55.172           27.586              0.000                       NaN                     NaN               NaN
+3  CAR138       3368      823        450             0.134           0.547     0.889        False             37.931           24.138             17.241                     6.897                  10.345            96.552
+4  CAR139       1991      637        391             0.196           0.614     0.627        False             20.690           17.241             17.241                    13.793                  13.793            82.759 
+ {'C_star_dev': 0.04736758250791884, 'f_R': 0.7371586068654472, 'f_T': 0.17239858906525574, 'dev_median_rna': 3991.0, 'dev_median_tcr': 2268.0, 'ext_median_rna': 2942.0, 'ext_median_tcr': 391.0, 'dev_median_TCR_per_T': 0.8827389796929173, 'dev_median_TCR_per_RNA': 0.4887125614662494}
+fold 1/29 (9s)
+fold 2/29 (10s)
+fold 3/29 (11s)
+fold 4/29 (17s)
+fold 5/29 (17s)
+fold 6/29 (18s)
+fold 7/29 (19s)
+fold 8/29 (20s)
+fold 9/29 (20s)
+fold 10/29 (21s)
+fold 11/29 (22s)
+fold 12/29 (22s)
+fold 13/29 (23s)
+fold 14/29 (23s)
+fold 15/29 (24s)
+fold 16/29 (24s)
+fold 17/29 (25s)
+fold 18/29 (25s)
+fold 19/29 (26s)
+fold 20/29 (26s)
+fold 21/29 (27s)
+fold 22/29 (28s)
+fold 23/29 (28s)
+fold 24/29 (28s)
+fold 25/29 (29s)
+fold 26/29 (29s)
+fold 27/29 (30s)
+fold 28/29 (31s)
+fold 29/29 (37s)
+  features estimator              cond  AUROC     AP  Brier  cal_slope  predicted_slope_labelfree  observed_relative_slope  AUROC_change  predicted_relative_slope
+0       k1        k2  external-matched  0.780  0.815  0.188      0.686                        NaN                    0.883        -0.018                       NaN
+1       k1        k2              full  0.798  0.830  0.172      0.777                        NaN                    1.000         0.000                       NaN
+2       k1     plain  external-matched  0.782  0.817  0.188      0.641                      0.632                    0.900        -0.006                     1.004
+3       k1     plain              full  0.788  0.824  0.177      0.712                      0.629                    1.000         0.000                     1.000
+4    naive     plain  external-matched  0.771  0.784  0.195      0.646                      0.546                    0.951         0.006                     0.961
+5    naive     plain              full  0.764  0.778  0.198      0.679                      0.568                    1.000         0.000                     1.000
