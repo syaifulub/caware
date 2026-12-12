@@ -1,0 +1,8 @@
+Amendment v17 run notes
+1. Plan fingerprinted (amendment_v17_fingerprint.txt) before run_v17.py was written.
+2. One run, one process, closed-form variances (as V16-3); no timing is reported. Log: run_v17.log.
+3. Sanity check passed: naive and K1+K2 observed relative slopes reproduce the stored V16-3 values (|diff| <= 1.2e-16).
+4. No fold was excluded (no s0 solution failure); median one noise-dominated feature (lambda0 < 0.5) per fold.
+5. K1+K2 at f = 0.1: |predicted - observed| = 0.1003, just above the pre-specified 0.10, so its verdict is
+   "qualitative agreement" by the rule as written.
+6. No deviation from the plan.

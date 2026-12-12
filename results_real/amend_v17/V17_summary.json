@@ -1,0 +1,38 @@
+{
+  "verdict": {
+    "naive/plain": "qualitative agreement",
+    "k1/plain": "quantitative agreement",
+    "k1/k2": "qualitative agreement"
+  },
+  "mean_abs_diff": {
+    "naive/plain": 0.1400955551033867,
+    "k1/plain": 0.029983756630999763,
+    "k1/k2": 0.04886921282828797
+  },
+  "mean_abs_diff_open_tool_vs_obs": 0.07799471340188953,
+  "excluded_folds": 0,
+  "noise_features_median": 1.0,
+  "median_lambda0": {
+    "naive/plain": 0.986195269709041,
+    "k1/plain": 0.986195269709041
+  },
+  "full_slopes": {
+    "naive/plain": 0.6786980223074671,
+    "k1/plain": 0.7119980766204556,
+    "k1/k2": 0.7726001507322133
+  },
+  "repro_vs_V16_3_absdiff": {
+    "0.5": [
+      0.0,
+      0.0
+    ],
+    "0.25": [
+      1.1102230246251565e-16,
+      1.1102230246251565e-16
+    ],
+    "0.1": [
+      0.0,
+      0.0
+    ]
+  }
+}
