@@ -1,0 +1,12 @@
+{
+  "development": {
+    "full_slope_naive": 0.6786980223074671,
+    "full_slope_k1k2": 0.7726001507322133,
+    "full_AUROC_naive": 0.7644230769230769,
+    "full_AUROC_k1k2": 0.8028846153846154
+  },
+  "GSE267097": {
+    "full_slope_naive": 0.45671417090882965,
+    "full_slope_k1k2": 0.6813172651941698
+  }
+}

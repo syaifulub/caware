@@ -1,0 +1,11 @@
+{
+  "P_slope_K1K2_closer_to_1": 0.5265,
+  "n_resamples_slope": 2000,
+  "P_AUROC_K1K2_greater": 0.705,
+  "dAUROC_90CI": [
+    -0.0576923076923076,
+    0.125
+  ],
+  "equivalence_margin": 0.05,
+  "equivalent_within_margin": false
+}
