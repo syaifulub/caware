@@ -1,0 +1,7 @@
+gene,expected_in,patients,median_log2_ratio,share_expected_direction,passes_90pct
+CD8A,CD8,28,2.8824006523052565,1.0,True
+GZMB,"['CD8', 'NK']",29,4.73172749804227,1.0,True
+PRF1,"['CD8', 'NK']",29,3.6746888947461676,1.0,True
+NKG7,"['CD8', 'NK']",29,3.4322482444946143,1.0,True
+GNLY,"['CD8', 'NK']",29,3.3520329156879742,1.0,True
+MS4A1,B,6,5.647666028463049,0.6666666666666666,False
