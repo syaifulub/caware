@@ -1,0 +1,8 @@
+Run history for amendment v12
+- AMENDMENT_v12.md written and fingerprinted before run_v12.py was written; run_v12.py hash appended before the run.
+- Single complete run (run_v12.log). Development and replication P1 per-patient changes reproduce the stored
+  medians exactly (asserted). One development bootstrap resample was dropped (slope not estimable).
+- Results contradict two statements of the v25 text, which are weakened accordingly: the calibration-slope
+  intervals of naive and K1+K2 overlap widely in both cohorts, so "K1+K2 calibrated best" is reported as a point
+  estimate only; external calibration-in-the-large favoured K1+K2 (interval excluding 0 only for the naive model).
+- The permutation null is centred below 0.5 (0.38), the known negative bias of leave-one-out AUROC without signal.
