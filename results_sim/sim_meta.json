@@ -1,0 +1,21 @@
+{
+  "design": "Simulation study for the coverage-aware framework (K1-K3).\n\nPre-specified design (fixed before any run):\n  Scenarios\n    A  null biology, depth-confounded training and test  -> spurious discrimination from depth\n    B  biological signal, no depth confounding           -> efficiency, calibration, coverage shift\n    C  biological signal, depth-confounded training, unconfounded test -> transportability\n  Training sets: n = 24 (8 positives; 200 replicates) and n = 96 (32 positives; 100 replicates),\n    drawn without replacement from a 1,200-patient training pool per scenario.\n  Test sets: 400 independent patients per scenario; coverage shift applied to the same test patients\n    by retaining 50%, 25% or 10% of RNA cells and TCR observations (models trained at full coverage).\n  Methods: naive/plain (V3E-like), naive/v3f (V3F-like), naive/k2, k1/plain, k1/k2,\n    coverage-only negative control, oracle (true latent biology).\n  Revision (second round): K2 was split into its two parts after an internal review; 'k2' now denotes\n    error-propagated prediction with naive coefficients, 'k2_simex' adds SIMEX coefficients (the\n    original K2) and 'simex_only' uses SIMEX coefficients without propagation. Seeds are unchanged, so\n    all other methods reproduce the first-round values exactly.\n  C* = 5th percentile of observed repertoire coverage in the training pool (label-free).\n  Within-patient variances: 32 bootstrap resamples (TCR, composition), s^2/n for RNA means.\n",
+  "args": {
+    "out": "results_sim",
+    "pool": 1200,
+    "test": 400,
+    "reps24": 200,
+    "reps96": 100,
+    "workers": 2,
+    "scenarios": "ABC"
+  },
+  "c_star_A": 0.11311261222836264,
+  "prevalence_pool_A": 0.32,
+  "prevalence_test_A": 0.3375,
+  "c_star_B": 0.12185513437971782,
+  "prevalence_pool_B": 0.2866666666666667,
+  "prevalence_test_B": 0.335,
+  "c_star_C": 0.12155066868373762,
+  "prevalence_pool_C": 0.31416666666666665,
+  "prevalence_test_C": 0.29
+}

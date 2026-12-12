@@ -1,0 +1,31 @@
+variant,descriptor,drift_SD_10pct
+genes20,evenness (naive),0.699708236402447
+genes20,Gini-Simpson plug-in (naive),-1.727311587338188
+genes20,top-clone fraction (naive),0.33428440771569734
+genes20,Shannon at C* (K1),-0.04234863373595179
+genes20,Gini-Simpson unbiased (K1),-0.06672030789068262
+genes20,dominance q=3 (K1),-0.08661612514036711
+negbin,evenness (naive),0.8144546220679922
+negbin,Gini-Simpson plug-in (naive),-1.8278968154842432
+negbin,top-clone fraction (naive),0.3312284315740562
+negbin,Shannon at C* (K1),-0.034687300081428514
+negbin,Gini-Simpson unbiased (K1),-0.026479419077243112
+negbin,dominance q=3 (K1),-0.09674249106782302
+lognormal,evenness (naive),0.6133122020838686
+lognormal,Gini-Simpson plug-in (naive),-3.721937704576664
+lognormal,top-clone fraction (naive),0.8756172115594734
+lognormal,Shannon at C* (K1),-0.055726789361684
+lognormal,Gini-Simpson unbiased (K1),-0.007134829992479615
+lognormal,dominance q=3 (K1),-0.07096181867250802
+misannot,evenness (naive),0.7465188276843027
+misannot,Gini-Simpson plug-in (naive),-1.6652121502481338
+misannot,top-clone fraction (naive),0.30022749463241416
+misannot,Shannon at C* (K1),-0.04333253994744694
+misannot,Gini-Simpson unbiased (K1),-0.039735467974358125
+misannot,dominance q=3 (K1),-0.07431858285319956
+combined,evenness (naive),0.6215351523086784
+combined,Gini-Simpson plug-in (naive),-2.7929785094832122
+combined,top-clone fraction (naive),0.7850232745951011
+combined,Shannon at C* (K1),-0.05145126637987479
+combined,Gini-Simpson unbiased (K1),0.026763660994631504
+combined,dominance q=3 (K1),-0.08307975700500736
