@@ -1,0 +1,19 @@
+kind,block,count,25%,50%,75%
+k1,CLR CD4,29.0,0.811,0.98,1.158
+k1,CLR CD8,29.0,0.965,1.024,1.156
+k1,CLR Mono,29.0,0.827,0.916,1.111
+k1,CLR NK,29.0,0.879,0.998,1.188
+k1,Gini-Simpson unbiased (K1),29.0,0.618,0.866,0.999
+k1,RNA CD8 cells,563.0,0.898,1.024,1.155
+k1,RNA all cells,577.0,0.897,1.013,1.135
+k1,Shannon at C* (K1),27.0,1.001,1.139,1.241
+k1,dominance q=3 (K1),26.0,0.795,0.913,1.02
+naive,Gini-Simpson plug-in (naive),29.0,0.552,0.925,1.053
+naive,RNA CD8 cells,563.0,0.897,1.006,1.138
+naive,RNA all cells,577.0,0.874,1.004,1.128
+naive,evenness (naive),29.0,0.93,1.038,1.228
+naive,prop CD4,29.0,0.92,1.037,1.143
+naive,prop CD8,29.0,0.895,1.038,1.205
+naive,prop Mono,29.0,0.94,1.016,1.097
+naive,prop NK,29.0,0.912,1.047,1.147
+naive,top-clone fraction (naive),29.0,0.837,0.971,1.097

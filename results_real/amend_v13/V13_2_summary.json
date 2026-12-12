@@ -1,0 +1,13 @@
+{
+  "C_star_global": 0.04736758250791884,
+  "bootstrap_reproduces_stored_max_abs_diff": 1.1102230246251565e-16,
+  "bootstrap_AUROC": 0.7980769230769231,
+  "bootstrap_slope": 0.7771650463508466,
+  "bootstrap_time_s": 18.394479594000018,
+  "closed_AUROC": 0.8028846153846154,
+  "closed_slope": 0.772617136887038,
+  "closed_time_s": 8.896818307000046,
+  "max_abs_diff_p": 0.021747340912976504,
+  "mean_abs_diff_p": 0.002076277916699039,
+  "spearman_p": 0.9970443349753692
+}

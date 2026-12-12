@@ -1,0 +1,53 @@
+feature,fraction,ratio_closed,ratio_boot
+CLR CD4,0.25,0.983,0.957
+CLR CD4,1.0,0.99,1.029
+CLR CD8,0.25,0.956,1.0
+CLR CD8,1.0,1.027,1.047
+CLR Mono,0.25,0.967,0.99
+CLR Mono,1.0,0.968,0.952
+CLR NK,0.25,0.968,1.012
+CLR NK,1.0,0.981,0.999
+Gini-Simpson plug-in (naive),0.25,1.107,1.385
+Gini-Simpson plug-in (naive),1.0,1.01,1.052
+Gini-Simpson unbiased (K1),0.25,1.019,1.454
+Gini-Simpson unbiased (K1),1.0,0.973,1.096
+RNA CD8 CD3D,0.25,0.962,0.982
+RNA CD8 CD3D,1.0,1.008,0.979
+RNA CD8 CD8A,0.25,1.138,1.101
+RNA CD8 CD8A,1.0,1.023,0.997
+RNA CD8 GZMB,0.25,1.016,1.028
+RNA CD8 GZMB,1.0,1.022,0.967
+RNA CD8 PDCD1,0.25,0.96,0.967
+RNA CD8 PDCD1,1.0,0.958,0.958
+RNA CD8 PRF1,0.25,1.072,1.067
+RNA CD8 PRF1,1.0,1.038,0.994
+RNA CD8 TCF7,0.25,1.042,1.012
+RNA CD8 TCF7,1.0,0.96,0.958
+RNA global CD3D,0.25,0.985,0.956
+RNA global CD3D,1.0,1.014,1.046
+RNA global CD8A,0.25,0.998,1.05
+RNA global CD8A,1.0,1.077,1.046
+RNA global GZMB,0.25,1.034,0.993
+RNA global GZMB,1.0,0.999,1.025
+RNA global PDCD1,0.25,1.006,0.996
+RNA global PDCD1,1.0,0.905,0.933
+RNA global PRF1,0.25,1.0,0.972
+RNA global PRF1,1.0,1.027,1.034
+RNA global TCF7,0.25,0.98,0.991
+RNA global TCF7,1.0,1.015,1.044
+Shannon at C* (K1),0.25,0.009,1.081
+Shannon at C* (K1),1.0,0.024,0.62
+comp CD4,0.25,0.984,0.997
+comp CD4,1.0,0.987,1.018
+comp CD8,0.25,0.99,0.991
+comp CD8,1.0,1.008,1.046
+comp Mono,0.25,0.991,0.962
+comp Mono,1.0,0.966,1.008
+comp NK,0.25,0.993,0.98
+comp NK,1.0,1.036,1.051
+dominance q=3 (K1),0.25,0.852,1.045
+dominance q=3 (K1),1.0,0.936,1.021
+evenness (naive),0.25,1.598,1.08
+evenness (naive),1.0,1.35,0.939
+top-clone fraction (naive),0.25,1.349,1.028
+top-clone fraction (naive),1.0,1.066,0.966

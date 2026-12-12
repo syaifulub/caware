@@ -1,0 +1,14 @@
+{
+  "n_samples": 29,
+  "fractions": [
+    1.0,
+    0.75,
+    0.5,
+    0.25,
+    0.1
+  ],
+  "seeds": 3,
+  "time_subsampling_s": 54.223615204000055,
+  "time_closed_form_s": 3.824366196000028,
+  "speedup": 14.178457926103805
+}

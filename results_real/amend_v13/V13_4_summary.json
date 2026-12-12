@@ -1,0 +1,17 @@
+{
+  "naive": {
+    "median_abs_cf_minus_sub_rel_slope": 0.07936091886522634,
+    "median_abs_cf_minus_obs_rel_slope": 0.09267210007829119,
+    "median_abs_sub_minus_obs_rel_slope": 0.03041658642414824,
+    "median_abs_cf_minus_sub_dauc_plain": 0.004254851031696871,
+    "median_abs_cf_minus_obs_dauc_plain": 0.011979129727205995
+  },
+  "k1": {
+    "median_abs_cf_minus_sub_rel_slope": 0.011575284425085042,
+    "median_abs_cf_minus_obs_rel_slope": 0.03097582042019148,
+    "median_abs_sub_minus_obs_rel_slope": 0.03391659887682996,
+    "median_abs_cf_minus_sub_dauc_plain": 0.006653702666324368,
+    "median_abs_cf_minus_obs_dauc_plain": 0.0062685063955914555
+  },
+  "closed_form_time_per_model_ms_median": 40.7332629999928
+}

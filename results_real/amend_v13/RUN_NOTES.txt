@@ -1,0 +1,18 @@
+Amendment v13 run notes (in order of running)
+
+1. Plan and caware_ext/analytic.py fingerprinted (amendment_v13_fingerprint.txt) before run_v13.py was written.
+2. V13-1 (run_v13.py var): true variances reproduce the stored bootstrap-variance study exactly (assertion), so the
+   stored bootstrap ratios are paired with the closed-form ratios. Adoption criterion (median ratio 0.80-1.25 at
+   both depths) passed for RNA means, composition proportions and CLR, unbiased Gini-Simpson, plug-in Gini-Simpson
+   and dominance. It failed for the delta-method entropy at C* (0.024 and 0.009), naive evenness (1.35, 1.60) and
+   naive top-clone fraction (1.07, 1.35 at 25%). As pre-specified, these three keep the frozen bootstraps
+   (assemblage bootstrap for the entropy; observation bootstrap for evenness and top-clone fraction). This decision
+   was implemented after V13-1 as the option naive_boot=True (default) in analytic_patient_features; the closed
+   forms of the adopted features are unchanged.
+3. Deviation: the plan says "global C*" for V13-2. The per-feature variance ratios use the global C*; the nested
+   LOPO uses fold-wise C*, as the stored primary analysis, so that the bootstrap arm reproduces the stored
+   predictions (it does, to 1e-16) and the comparison is like for like.
+4. V13-4 (run_v13.py curve) used the stored bootstrap features (results_sim/_cache_features_B.pkl), so that the
+   closed-form curve is compared with the stored subsampling estimates for identical fitted models.
+5. V13-5 was first started while V13-3 was running and was cancelled, because both would compete for the two
+   cores; it was re-run alone afterwards. V13-2's timing ran alone.
